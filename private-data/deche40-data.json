@@ -1,0 +1,526 @@
+{
+ "note": "Đề chế mới 40 câu chương 1–6, làm ngày 31/12/2026; đáp án và giải thích đã đối chiếu giáo trình theo file đáp án cùng ngày.",
+ "total": 40,
+ "items": [
+  {
+   "number": 1,
+   "chapter": 1,
+   "question": "Một học sinh tóm tắt: “Đại hội VII khẳng định nền tảng tư tưởng, Đại hội IX nhận thức đầy đủ hơn về định nghĩa hệ thống quan điểm, giáo trình dùng khái niệm Đại hội XI nêu làm định nghĩa mở đầu chương 1.” Tóm tắt này đúng ở điểm nào?",
+   "options": {
+    "A": "Đúng cả ba mốc, vì ba Đại hội làm ba việc khác nhau trong quá trình nhận thức.",
+    "B": "Sai, vì định nghĩa chỉ xuất hiện lần đầu ở Đại hội XI nên IX không liên quan.",
+    "C": "Sai, vì Đại hội VII mới là mốc nêu định nghĩa đầy đủ nhất.",
+    "D": "Đúng một phần, vì Đại hội IX và XI hoàn toàn không có nội dung định nghĩa giống nhau."
+   },
+   "correct": "A",
+   "note": "Giải thích: Lý do đúng: VII (1991) khẳng định nền tảng tư tưởng/kim chỉ nam; IX (4/2001) nhận thức đầy đủ hơn, nêu định nghĩa; XI (2011) nêu khái niệm giáo trình dùng ở tr.12. Vì sao nhiễu chính sai: B phủ nhận mốc IX có trong giáo trình; C hoán đổi vai trò VII với IX/XI; D sai vì nội dung định nghĩa ở IX và XI trùng nhau về cốt lõi. Nguồn: GT C1, I, tr.12, 16–17; đối chiếu 87 câu 1, flashcard drive-c1-005."
+  },
+  {
+   "number": 2,
+   "chapter": 2,
+   "question": "Cách xếp loại nào đúng về cơ sở hình thành tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Chủ nghĩa yêu nước là nhân tố chủ quan; phẩm chất của Hồ Chí Minh là cơ sở thực tiễn.",
+    "B": "Thực tiễn Việt Nam và thế giới đặt ra câu hỏi cứu nước; chủ nghĩa yêu nước, tinh hoa văn hóa nhân loại và chủ nghĩa Mác – Lênin thuộc cơ sở lý luận; phẩm chất, tài năng của Hồ Chí Minh thuộc nhân tố chủ quan.",
+    "C": "Khủng hoảng đường lối cứu nước là cơ sở lý luận; chủ nghĩa Mác – Lênin là cơ sở thực tiễn.",
+    "D": "Cả ba nhóm trên đều thuộc cơ sở thực tiễn vì đều tồn tại trong lịch sử."
+   },
+   "correct": "B",
+   "note": "Giải thích: Lý do đúng: đúng cấu trúc ba phần của mục I chương 2 và vai trò từng nguồn. Vì sao nhiễu chính sai: A, C hoán đổi cột; D xóa phân biệt mà chương 2 xây dựng. Nguồn: GT C2, I.1–I.3, tr.31–45; NTPhuong tr.1 (đề cương chương 2)."
+  },
+  {
+   "number": 3,
+   "chapter": 3,
+   "question": "Một bạn lập luận: “Ở Việt Nam cũng như châu Âu, phải giải phóng giai cấp trước, rồi mới giải phóng dân tộc.” Lập luận này sai ở điểm nào theo tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Sai vì chỉ cần giải phóng dân tộc, không cần quan tâm giải phóng giai cấp nữa.",
+    "B": "Sai vì ở thuộc địa, giải phóng dân tộc là nhiệm vụ hàng đầu và là tiền đề để giải phóng giai cấp, đồng thời vẫn phải kết hợp hài hòa vấn đề dân tộc với vấn đề giai cấp.",
+    "C": "Đúng, vì trình tự giải phóng ở mọi nước đều giống nhau.",
+    "D": "Sai vì phải tách bạch hoàn toàn vấn đề dân tộc khỏi vấn đề giai cấp."
+   },
+   "correct": "B",
+   "note": "Giải thích: Lý do: nhiệm vụ hàng đầu ở thuộc địa là giải phóng dân tộc; giải phóng dân tộc là tiền đề giải phóng giai cấp, nhưng dân tộc và giai cấp kết hợp chặt chẽ, giải quyết hài hòa. Nhiễu chính: A bỏ mất mục tiêu giai cấp; D tách bạch hai vấn đề; C áp trình tự châu Âu cho thuộc địa. Nguồn: data Moodle C3 lần 1 câu 7, 18; lần 2 câu 16; 87 câu 33."
+  },
+  {
+   "number": 4,
+   "chapter": 4,
+   "question": "Vì sao việc Hồ Chí Minh đưa thêm phong trào yêu nước vào sự ra đời của Đảng Cộng sản Việt Nam không trái tinh thần chủ nghĩa Mác – Lênin?",
+   "options": {
+    "A": "Vì phong trào yêu nước thay thế hoàn toàn chủ nghĩa Mác – Lênin.",
+    "B": "Vì đảng cộng sản ở mọi nước đều phải ra đời từ phong trào yêu nước.",
+    "C": "Vì phong trào công nhân ở Việt Nam không đóng vai trò gì.",
+    "D": "Vì ở xã hội thuộc địa, phong kiến, mâu thuẫn cơ bản là toàn thể nhân dân với đế quốc và tay sai; phong trào công nhân kết hợp nhuần nhuyễn với phong trào yêu nước cùng mục tiêu độc lập, tự do."
+   },
+   "correct": "D",
+   "note": "Giải thích: Lý do: yếu tố sáng tạo phù hợp điều kiện cụ thể thuộc địa, vẫn trên nền tảng Mác – Lênin kết hợp phong trào công nhân. Nhiễu chính: A và C xóa mất một trong ba yếu tố; B khái quát hóa sai phạm vi. Nguồn: Giáo trình C4 mục I.1 tr.115–116; 87 câu 49."
+  },
+  {
+   "number": 5,
+   "chapter": 5,
+   "question": "Một giai đoạn cách mạng mới đòi hỏi thay đổi khẩu hiệu và phương pháp tập hợp lực lượng cho phù hợp đối tượng. Theo tư tưởng Hồ Chí Minh, điều gì không được phép thay đổi theo sự điều chỉnh đó?",
+   "options": {
+    "A": "Chủ trương đại đoàn kết toàn dân tộc",
+    "B": "Chính sách tập hợp lực lượng của từng giai đoạn",
+    "C": "Phương pháp vận động từng đối tượng cụ thể",
+    "D": "Mục đích chung cụ thể của Mặt trận trong từng giai đoạn"
+   },
+   "correct": "A",
+   "note": "Giải thích: Chính sách, phương pháp tập hợp có thể và cần điều chỉnh, mục đích chung của Mặt trận cũng xác định cụ thể theo giai đoạn; nhưng chủ trương đại đoàn kết không bao giờ được thay đổi vì đó là nhân tố quyết định thành bại, chiến lược lâu dài nhất quán. Nhiễu chính B/C/D đều là những thứ giáo trình cho phép điều chỉnh. Nguồn: GT C5 I.1a tr.156; I.3 tr.160–161."
+  },
+  {
+   "number": 6,
+   "chapter": 6,
+   "question": "Phát biểu X: \"Văn hóa là toàn bộ sáng tạo, phát minh của loài người — từ ngôn ngữ, pháp luật, khoa học đến công cụ ăn, mặc, ở và cách sử dụng chúng — để thích ứng nhu cầu đời sống và sự sinh tồn.\" Phát biểu Y: \"Văn hóa là đời sống tinh thần của xã hội, thuộc kiến trúc thượng tầng.\" Nhận định đúng là gì?",
+   "options": {
+    "A": "X là nghĩa hẹp, Y là nghĩa rộng",
+    "B": "Chỉ X đúng, Y trái quan niệm của Hồ Chí Minh",
+    "C": "Chỉ Y đúng, X là quan niệm của UNESCO",
+    "D": "X là nghĩa rộng, Y là nghĩa hẹp; cả hai đều là cách tiếp cận của Hồ Chí Minh"
+   },
+   "correct": "D",
+   "note": "Giải thích: Bốn cách tiếp cận gồm nghĩa rộng (tổng hợp mọi phương thức sinh hoạt, định nghĩa 8/1943) và nghĩa hẹp (đời sống tinh thần, kiến trúc thượng tầng, cách bàn sau Cách mạng Tháng Tám). A đảo hai nghĩa; B/C loại bỏ một cách tiếp cận có thật trong giáo trình. Nguồn: GT C6 I.1a tr.191–192."
+  },
+  {
+   "number": 7,
+   "chapter": 1,
+   "question": "Vì sao đối tượng nghiên cứu của môn học không dừng lại ở các bài nói, bài viết của Hồ Chí Minh?",
+   "options": {
+    "A": "Vì bài nói, bài viết không có giá trị khoa học nếu chưa được in thành sách.",
+    "B": "Vì chỉ cần nghiên cứu quá trình sau này, không cần đọc di sản của Người.",
+    "C": "Vì đối tượng nghiên cứu chỉ là tiểu sử cá nhân của Hồ Chí Minh.",
+    "D": "Vì hệ thống quan điểm còn thể hiện trong hoạt động cách mạng, cuộc sống hằng ngày và quá trình được vận dụng, phát triển sáng tạo trong thực tiễn Việt Nam."
+   },
+   "correct": "D",
+   "note": "Giải thích: Lý do đúng: đối tượng gồm toàn bộ quan điểm trong di sản (bài nói, bài viết, hoạt động, cuộc sống) và quá trình “hiện thực hóa” hệ thống quan điểm trong thực tiễn. Vì sao nhiễu chính sai: A hạ thấp văn bản trái với phương pháp phân tích văn bản; B bỏ mặt thứ nhất; C thu hẹp thành tiểu sử. Nguồn: GT C1, II, tr.19; III.2, tr.24–25."
+  },
+  {
+   "number": 8,
+   "chapter": 2,
+   "question": "Về thất bại của các phong trào yêu nước theo khuynh hướng dân chủ tư sản ở Việt Nam đầu thế kỷ XX, phân biệt nào đúng theo giáo trình?",
+   "options": {
+    "A": "Nguyên nhân sâu xa là chưa có đường lối đúng đắn; nguyên nhân trực tiếp là giai cấp tư sản còn non yếu.",
+    "B": "Cả hai nguyên nhân đều là trực tiếp và không cần phân biệt.",
+    "C": "Thất bại chỉ do tư tưởng phong kiến lỗi thời của sĩ phu, văn thân.",
+    "D": "Nguyên nhân sâu xa là giai cấp tư sản Việt Nam còn non yếu; nguyên nhân trực tiếp là các tổ chức và người lãnh đạo chưa có đường lối, phương pháp cách mạng đúng đắn."
+   },
+   "correct": "D",
+   "note": "Giải thích: Lý do đúng: giáo trình phân biệt rõ sâu xa/trực tiếp theo đúng thứ tự này. Vì sao nhiễu chính sai: A đảo ngược; B xóa phân biệt; C lấy nguyên nhân của khởi nghĩa Cần Vương áp cho phong trào dân chủ tư sản. Nguồn: GT C2, I.1a, tr.31–32."
+  },
+  {
+   "number": 9,
+   "chapter": 3,
+   "question": "Cách mạng Tháng Tám 1945 là tổng khởi nghĩa chủ yếu dựa vào lực lượng chính trị, kết hợp lực lượng vũ trang. Điều này có mâu thuẫn với luận điểm cách mạng giải phóng dân tộc phải tiến hành bằng bạo lực cách mạng không?",
+   "options": {
+    "A": "Không, vì bạo lực cách mạng của quần chúng gồm lực lượng chính trị và quân sự, hình thức đấu tranh chính trị và vũ trang, vận dụng tùy tình hình cụ thể.",
+    "B": "Có, vì bạo lực cách mạng chỉ là đấu tranh vũ trang.",
+    "C": "Có, vì tổng khởi nghĩa là phương pháp cải lương.",
+    "D": "Không, vì bạo lực cách mạng chỉ là đấu tranh chính trị, không cần lực lượng vũ trang."
+   },
+   "correct": "A",
+   "note": "Giải thích: Lý do: chính trị của quần chúng là cơ sở, nền tảng; vũ trang có ý nghĩa quyết định tiêu diệt lực lượng quân sự của thực dân; kết hợp tùy hoàn cảnh. Nhiễu chính: B và D đều thu hẹp bạo lực cách mạng thành một hình thức duy nhất. Nguồn: Giáo trình C3 tr.82–83; 87 câu 29."
+  },
+  {
+   "number": 10,
+   "chapter": 4,
+   "question": "Nhận định nào đúng về luận điểm “Đảng ta là đạo đức, là văn minh”?",
+   "options": {
+    "A": "Đó chỉ là cách nói khác của nguyên tắc kỷ luật nghiêm minh, tự giác.",
+    "B": "Đó có nghĩa Đảng đứng trên Hiến pháp và pháp luật.",
+    "C": "Đó có nghĩa đảng viên không cần tu dưỡng đạo đức cách mạng.",
+    "D": "Đó là nội dung đặc sắc, bước phát triển sáng tạo của Hồ Chí Minh so với lý luận Lênin về đảng kiểu mới của giai cấp vô sản."
+   },
+   "correct": "D",
+   "note": "Giải thích: Lý do: giáo trình kết luận xây dựng Đảng là đạo đức, là văn minh là nội dung đặc sắc, sáng tạo; Đảng văn minh hoạt động trong khuôn khổ Hiến pháp, pháp luật, đội ngũ phải thấm nhuần đạo đức cách mạng. Nhiễu chính: B ngược hẳn nội dung Đảng văn minh. Nguồn: Giáo trình C4 mục I.2.a tr.116–119."
+  },
+  {
+   "number": 11,
+   "chapter": 5,
+   "question": "Ba phát biểu: (1) Nền gốc của đại đoàn kết là công nhân, nông dân và các tầng lớp nhân dân lao động khác. (2) Nền tảng của khối đại đoàn kết toàn dân tộc là công nhân, nông dân và trí thức. (3) Liên minh công nông là nền tảng của Mặt trận dân tộc thống nhất. Phát biểu nào đúng theo giáo trình?",
+   "options": {
+    "A": "Chỉ (1) và (2)",
+    "B": "Chỉ (2) và (3)",
+    "C": "Cả (1), (2) và (3)",
+    "D": "Chỉ (1) và (3)"
+   },
+   "correct": "C",
+   "note": "Giải thích: Cả ba đều đúng nhưng ở ba đối tượng khác nhau: nền gốc của đại đoàn kết, nền tảng của khối, nền tảng của Mặt trận trong câu trích của Hồ Chí Minh. Nhiễu chính là tưởng ba cụm mâu thuẫn nhau nên phải loại một cụm. Nguồn: GT C5 I.2b tr.159; I.4b tr.163–164."
+  },
+  {
+   "number": 12,
+   "chapter": 6,
+   "question": "Quan điểm nào đúng về quan hệ văn hóa với chính trị, kinh tế, xã hội theo Hồ Chí Minh?",
+   "options": {
+    "A": "Văn hóa đứng ngoài chính trị và kinh tế để giữ tính độc lập tuyệt đối",
+    "B": "Bốn vấn đề chính trị, kinh tế, văn hóa, xã hội quan trọng ngang nhau, tác động qua lại; văn hóa ở trong chính trị, trong kinh tế, phục vụ nhiệm vụ chính trị và tác động tích cực trở lại kinh tế",
+    "C": "Văn hóa hoàn toàn phụ thuộc kinh tế nên không tác động trở lại kinh tế",
+    "D": "Chỉ cần giải phóng văn hóa trước, chính trị và xã hội sẽ tự được giải phóng theo"
+   },
+   "correct": "B",
+   "note": "Giải thích: Văn hóa không đứng ngoài chính trị, kinh tế; thuộc kiến trúc thượng tầng nhưng không hoàn toàn phụ thuộc kinh tế. A sai ở \"đứng ngoài, độc lập tuyệt đối\"; C sai ở \"hoàn toàn phụ thuộc, không tác động trở lại\"; D đảo thứ tự: giải phóng chính trị, xã hội mới mở đường giải phóng văn hóa. Nguồn: GT C6 I.1b tr.192–193."
+  },
+  {
+   "number": 13,
+   "chapter": 1,
+   "question": "Nhận định nào diễn đạt đúng nguyên tắc thống nhất tính đảng và tính khoa học?",
+   "options": {
+    "A": "Đã đứng trên lập trường giai cấp công nhân thì không cần bảo đảm tính khách quan của luận cứ.",
+    "B": "Muốn bảo đảm tính khoa học thì phải đứng ngoài Cương lĩnh, đường lối của Đảng.",
+    "C": "Nghiên cứu trên lập trường giai cấp công nhân, quán triệt Cương lĩnh/đường lối của Đảng, đồng thời bảo đảm tính khách quan, khoa học của các luận cứ.",
+    "D": "Tính đảng và tính khoa học là hai nguyên tắc tách rời, mỗi nghiên cứu chỉ chọn một."
+   },
+   "correct": "C",
+   "note": "Giải thích: Lý do đúng: giáo trình đặt lập trường/quán triệt đường lối và khách quan/khoa học trong cùng một nguyên tắc thống nhất. Vì sao nhiễu chính sai: A, B, D đều tách hai mặt mà giáo trình yêu cầu thống nhất chặt chẽ. Nguồn: GT C1, III.1a, tr.20."
+  },
+  {
+   "number": 14,
+   "chapter": 2,
+   "question": "Việc Hồ Chí Minh kế thừa tư tưởng Nho giáo về tu dưỡng đạo đức, Phật giáo về từ bi, Lão giáo về hòa đồng với thiên nhiên và phát triển chủ nghĩa Tam dân thành Độc lập – Tự do – Hạnh phúc thể hiện cách tiếp cận nào?",
+   "options": {
+    "A": "Kế thừa, đổi mới, phát triển có chọn lọc những giá trị tích cực để giải quyết vấn đề thực tiễn cách mạng Việt Nam.",
+    "B": "Tiếp thu nguyên vẹn mọi học thuyết phương Đông.",
+    "C": "Phủ nhận toàn bộ văn hóa phương Đông để chỉ theo phương Tây.",
+    "D": "Tuyệt đối hóa một học thuyết và coi đó là nền tảng duy nhất."
+   },
+   "correct": "A",
+   "note": "Giải thích: Lý do đúng: giáo trình dùng các động từ kế thừa, đổi mới, phát triển, vận dụng sáng tạo gắn với thực tiễn Việt Nam; Tam dân được phát triển sáng tạo thành Độc lập – Tự do – Hạnh phúc. Vì sao nhiễu chính sai: B, C, D là ba cực đoan giáo trình không khẳng định. Nguồn: GT C2, I.2b, tr.37–39."
+  },
+  {
+   "number": 15,
+   "chapter": 3,
+   "question": "Phát biểu: “Xã hội xã hội chủ nghĩa có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu.” Phát biểu này thuộc nội dung nào?",
+   "options": {
+    "A": "Mục tiêu về văn hóa của CNXH ở Việt Nam.",
+    "B": "Động lực của CNXH ở Việt Nam.",
+    "C": "Đặc trưng cơ bản về kinh tế của xã hội XHCN.",
+    "D": "Tính chất của thời kỳ quá độ."
+   },
+   "correct": "C",
+   "note": "Giải thích: Lý do: đây là đặc trưng thứ hai trong bốn đặc trưng cơ bản, trả lời xã hội XHCN là xã hội thế nào về kinh tế. Nhiễu chính: mục tiêu kinh tế ở Việt Nam diễn đạt là xây dựng nền kinh tế phát triển cao gắn với mục tiêu chính trị, công nghiệp và nông nghiệp hiện đại — gần nhưng khác câu hỏi phân loại. Nguồn: Giáo trình C3 mục II.1.c tr.88–89; mục II.2.a tr.92."
+  },
+  {
+   "number": 16,
+   "chapter": 4,
+   "question": "Một tổ chức Đảng thảo luận rất dân chủ nhưng nội bộ không trong sạch, vững mạnh, ý kiến cá nhân lấn át chân lý chung. Theo Hồ Chí Minh, điều kiện tiên quyết nào của nguyên tắc tập trung dân chủ chưa được bảo đảm?",
+   "options": {
+    "A": "Tổ chức Đảng phải trong sạch, vững mạnh.",
+    "B": "Phải bỏ khâu thảo luận để tập trung nhanh hơn.",
+    "C": "Phải để cá nhân phụ trách quyết định mọi việc thay tập thể.",
+    "D": "Phải theo đuôi ý kiến quần chúng."
+   },
+   "correct": "A",
+   "note": "Giải thích: Lý do: tập trung trên nền tảng dân chủ, dân chủ đi đến tập trung; điều kiện tiên quyết là tổ chức Đảng trong sạch, vững mạnh. Nhiễu chính: B, C phá vỡ cân bằng tập thể lãnh đạo – cá nhân phụ trách. Nguồn: Giáo trình C4 mục I.2.b tr.120–121; flashcard drive-c4-011 (đã sửa 27/12)."
+  },
+  {
+   "number": 17,
+   "chapter": 5,
+   "question": "Một tổ chức muốn quy tụ các tầng lớp có lợi ích khác nhau. Cách làm nào đúng với điều kiện xây dựng khối đại đoàn kết theo Hồ Chí Minh?",
+   "options": {
+    "A": "Yêu cầu mọi tầng lớp từ bỏ lợi ích riêng để chỉ còn lợi ích chung",
+    "B": "Để mỗi tầng lớp tự theo đuổi lợi ích riêng, không cần mẫu số chung",
+    "C": "Lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng các lợi ích khác biệt chính đáng",
+    "D": "Chỉ quy tụ những tầng lớp có lợi ích hoàn toàn giống nhau"
+   },
+   "correct": "C",
+   "note": "Giải thích: Điều kiện thứ nhất là tìm điểm tương đồng trong quan hệ lợi ích, lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng lợi ích khác biệt chính đáng. A sai vì xóa bỏ lợi ích riêng chính đáng; B sai vì thiếu mẫu số chung; D sai vì thu hẹp chủ thể, trái yêu cầu tập hợp mọi người hướng mục tiêu chung. Nguồn: GT C5 I.3 tr.160–161; I.2a tr.158."
+  },
+  {
+   "number": 18,
+   "chapter": 6,
+   "question": "Một cán bộ rất giỏi chuyên môn nhưng thiếu đạo đức cách mạng; một cán bộ khác có đạo đức tốt nhưng năng lực yếu. Đánh giá nào đúng theo Hồ Chí Minh?",
+   "options": {
+    "A": "Cán bộ giỏi chuyên môn vẫn dùng được tốt vì tài là gốc",
+    "B": "Cần cả đức và tài thống nhất, đức là gốc; thiếu tài làm việc khó, thiếu đức thì vô dụng, thậm chí có hại, và kiểm chứng bằng hiệu quả thực tế",
+    "C": "Chỉ cần đạo đức, tài năng không quan trọng",
+    "D": "Đức và tài đều là gốc như nhau nên thiếu một trong hai vẫn cân bằng"
+   },
+   "correct": "B",
+   "note": "Giải thích: Đức là tiêu chuẩn mục đích, tài là phương tiện; đức, hồng, phẩm chất là gốc, tài đặt trên nền đức; thước đo là hiệu quả thực tế. A đảo gốc; C bỏ tài; D san bằng đức – tài trái giáo trình. Nguồn: GT C6 II.1 tr.203; bộ 87 câu 74, 75, 80."
+  },
+  {
+   "number": 19,
+   "chapter": 1,
+   "question": "Một bài nghiên cứu làm hai việc: (1) lần theo một quan điểm của Hồ Chí Minh qua các giai đoạn xuất hiện và phát triển trong lịch sử; (2) đề xuất cách vận dụng sáng tạo quan điểm ấy trong điều kiện lịch sử mới của đất nước. Hai việc tương ứng với quan điểm phương pháp luận nào?",
+   "options": {
+    "A": "(1) Kế thừa và phát triển; (2) lịch sử – cụ thể.",
+    "B": "(1) Toàn diện và hệ thống; (2) tính đảng và tính khoa học.",
+    "C": "Cả hai việc đều chỉ thuộc quan điểm toàn diện và hệ thống.",
+    "D": "(1) Lịch sử – cụ thể; (2) kế thừa và phát triển."
+   },
+   "correct": "D",
+   "note": "Giải thích: Lý do đúng: lịch sử – cụ thể xem xét hiện tượng xuất hiện/trải qua giai đoạn phát triển/nay trở thành như thế nào; kế thừa và phát triển đòi hỏi phát triển sáng tạo trong điều kiện lịch sử mới. Vì sao nhiễu chính sai: A đảo ngược hai quan điểm; B, C gán sai dấu hiệu nhận diện. Nguồn: GT C1, III.1c, tr.22; III.1đ, tr.23."
+  },
+  {
+   "number": 20,
+   "chapter": 2,
+   "question": "Lập luận nào phản bác đúng ý kiến “tư tưởng Hồ Chí Minh chỉ sao chép chủ nghĩa Mác – Lênin”?",
+   "options": {
+    "A": "Chủ nghĩa Mác – Lênin là tiền đề lý luận quan trọng nhất, nhưng Hồ Chí Minh vận dụng sáng tạo vào điều kiện Việt Nam, bổ sung và phát triển về cách mạng giải phóng dân tộc, chủ nghĩa xã hội và nhiều lĩnh vực khác.",
+    "B": "Hồ Chí Minh không tiếp thu gì từ chủ nghĩa Mác – Lênin.",
+    "C": "Tư tưởng Hồ Chí Minh chỉ dựa vào truyền thống phương Đông nên không liên quan Mác – Lênin.",
+    "D": "Sao chép là đúng vì vận dụng vào nước thuộc địa không tạo ra điểm mới nào."
+   },
+   "correct": "A",
+   "note": "Giải thích: Lý do đúng: giáo trình khẳng định vai trò quyết định của Mác – Lênin đồng thời khẳng định vận dụng sáng tạo, bổ sung, phát triển. Vì sao nhiễu chính sai: B, C phủ nhận nguồn quyết định; D phủ nhận sáng tạo đã được giáo trình chỉ ra, ví dụ Cương lĩnh đầu tiên giải quyết quan hệ giai cấp – dân tộc – quốc tế. Nguồn: GT C2, I.2c, tr.40–42; II.3, tr.50–51."
+  },
+  {
+   "number": 21,
+   "chapter": 3,
+   "question": "Một địa phương chỉ chú trọng tăng thu nhập cho dân, nhưng dân không được bàn bạc, không được kiểm tra việc thực hiện chính sách, khối đoàn kết bị xem nhẹ. Theo tư tưởng Hồ Chí Minh về động lực CNXH, cách làm này thiếu điều gì?",
+   "options": {
+    "A": "Chỉ thiếu lợi ích của dân.",
+    "B": "Không thiếu gì, vì lợi ích vật chất là động lực duy nhất quyết định.",
+    "C": "Thiếu dân chủ của dân và sức mạnh đoàn kết toàn dân; ba khía cạnh lợi ích, dân chủ, đoàn kết gắn bó hữu cơ, là cơ sở, tiền đề của nhau.",
+    "D": "Thiếu sự sao chép mô hình của các nước anh em."
+   },
+   "correct": "C",
+   "note": "Giải thích: Lý do: nội lực nhân dân quyết định, phải bảo đảm cả lợi ích của dân, dân chủ của dân, sức mạnh đoàn kết toàn dân. Nhiễu chính: B tuyệt đối hóa một khía cạnh; D trái nguyên tắc học tập không áp đặt máy móc. Nguồn: Giáo trình C3 mục II.2.b tr.94–96; 87 câu 32."
+  },
+  {
+   "number": 22,
+   "chapter": 4,
+   "question": "Đảng tuy đông người nhưng khi tiến đánh chỉ như một người. Theo giáo trình, điều đó là nhờ nguyên tắc nào?",
+   "options": {
+    "A": "Đoàn kết, thống nhất trong Đảng.",
+    "B": "Đoàn kết quốc tế.",
+    "C": "Liên hệ mật thiết với nhân dân.",
+    "D": "Kỷ luật nghiêm minh, tự giác."
+   },
+   "correct": "D",
+   "note": "Giải thích: Lý do: sức mạnh đảng cộng sản bắt nguồn từ kỷ luật; nhờ kỷ luật mà đông người, cùng một ý chí và hành động. Nhiễu chính: A là đáp án data cũ từng chấm sai, đã sửa theo giáo trình tr.122; đoàn kết là thống nhất trên cơ sở Mác – Lênin, Cương lĩnh, đường lối, nghị quyết. Nguồn: Giáo trình C4 tr.122–123; flashcard moodle-c4-032, drive-c4-014, drive-c4-015."
+  },
+  {
+   "number": 23,
+   "chapter": 5,
+   "question": "Trong Mặt trận, các thành viên còn ý kiến khác nhau về một vấn đề. Cách xử lý nào thể hiện đúng nguyên tắc hiệp thương dân chủ?",
+   "options": {
+    "A": "Lực lượng lãnh đạo quyết định thay, các thành viên chấp hành để giữ đoàn kết",
+    "B": "Bỏ qua vấn đề khác biệt, không bàn tới để tránh mất đoàn kết",
+    "C": "Chỉ bàn với các thành viên có cùng quan điểm rồi thông báo kết quả",
+    "D": "Đem vấn đề ra bàn bạc công khai để đi đến nhất trí, loại trừ áp đặt và dân chủ hình thức"
+   },
+   "correct": "D",
+   "note": "Giải thích: Hiệp thương dân chủ đòi hỏi mọi vấn đề của Mặt trận được bàn bạc công khai, đi đến nhất trí, loại trừ áp đặt, dân chủ hình thức; phương châm cầu đồng tồn dị. A là áp đặt; B là đoàn kết xuôi chiều, tránh đấu tranh; C loại trừ thành viên khỏi bàn bạc. Nguồn: GT C5 I.4b tr.165–166."
+  },
+  {
+   "number": 24,
+   "chapter": 6,
+   "question": "Ghép chuẩn mực với vai trò. Bộ ghép nào đúng?",
+   "options": {
+    "A": "Bao trùm, chi phối các phẩm chất khác — cần, kiệm, liêm, chính, chí công vô tư; cốt lõi gắn hoạt động hằng ngày — trung với nước, hiếu với dân",
+    "B": "Bao trùm, chi phối các phẩm chất khác — trung với nước, hiếu với dân; cốt lõi gắn hoạt động hằng ngày — cần, kiệm, liêm, chính, chí công vô tư",
+    "C": "Bao trùm, chi phối các phẩm chất khác — thương yêu con người; cốt lõi hằng ngày — tinh thần quốc tế trong sáng",
+    "D": "Bốn chuẩn mực hoàn toàn ngang nhau, không chuẩn mực nào bao trùm hay cốt lõi hơn"
+   },
+   "correct": "B",
+   "note": "Giải thích: Trung với nước, hiếu với dân là phẩm chất bao trùm quan trọng nhất; cần, kiệm, liêm, chính, chí công vô tư là nội dung cốt lõi gắn hoạt động hằng ngày; thương yêu con người và tinh thần quốc tế trong sáng là hai chuẩn mực còn lại. A hoán đổi hai vai trò; C gán sai vai trò; D phủ nhận phân biệt của giáo trình. Nguồn: GT C6 II.2 tr.204–212."
+  },
+  {
+   "number": 25,
+   "chapter": 1,
+   "question": "Hai sinh viên cùng học về thống nhất lý luận và thực tiễn. Sinh viên X thuộc lòng định nghĩa nhưng không vận dụng vào vấn đề nào. Sinh viên Y bỏ qua lý luận, chỉ dựa vào kinh nghiệm cá nhân. Đánh giá nào đúng theo giáo trình?",
+   "options": {
+    "A": "X đúng vì lý luận phải tách khỏi thực tiễn mới khách quan.",
+    "B": "Cả hai đều chưa đúng: lý luận phải gắn với thực tiễn và thực hành phải nhằm theo lý luận, không tuyệt đối hóa mặt nào.",
+    "C": "Y đúng vì thực tiễn luôn thay thế được lý luận.",
+    "D": "Cả hai đều đúng vì mỗi người chọn một mặt của nguyên tắc."
+   },
+   "correct": "B",
+   "note": "Giải thích: Lý do đúng: giáo trình phê phán “lý luận suông”, đồng thời khẳng định không tuyệt đối hóa mặt nào giữa lý luận và thực tiễn. Vì sao nhiễu chính sai: A, C, D đều tách hoặc tuyệt đối hóa một mặt. Nguồn: GT C1, III.1b, tr.20–22."
+  },
+  {
+   "number": 26,
+   "chapter": 2,
+   "question": "Mốc nào phân biệt đúng hai thời kỳ 1911–1920 và 1920–1930?",
+   "options": {
+    "A": "1911–1920 tìm thấy con đường cứu nước theo cách mạng vô sản, chốt ở việc đọc Luận cương của Lênin tháng 7/1920 và Đại hội Tua tháng 12/1920; 1920–1930 hình thành những nội dung cơ bản, chốt ở Đảng Cộng sản Việt Nam và Cương lĩnh chính trị đầu tiên đầu năm 1930.",
+    "B": "1911–1920 đã hoàn thành Cương lĩnh chính trị đầu tiên; 1920–1930 mới bắt đầu tìm đường cứu nước.",
+    "C": "Cả hai thời kỳ đều kết thúc bằng Cách mạng Tháng Tám 1945.",
+    "D": "1920–1930 là thời kỳ bị phê phán “hữu khuynh”, “dân tộc chủ nghĩa”."
+   },
+   "correct": "A",
+   "note": "Giải thích: Lý do đúng: đúng tên gọi và mốc chốt của hai thời kỳ theo giáo trình. Vì sao nhiễu chính sai: B đảo ngược; C lấy mốc của thời kỳ 1941–1969; D lấy đặc điểm thời kỳ 1930–1941. Nguồn: GT C2, II.2–II.3, tr.47–51."
+  },
+  {
+   "number": 27,
+   "chapter": 3,
+   "question": "Cặp nào ghép đúng tính chất và đặc điểm lớn nhất của thời kỳ quá độ lên CNXH ở Việt Nam?",
+   "options": {
+    "A": "Tính chất: từ nước nông nghiệp lạc hậu tiến thẳng lên CNXH. Đặc điểm lớn nhất: cải biến sâu sắc nhất nhưng phức tạp, lâu dài.",
+    "B": "Tính chất: tiến nhanh, tiến vượt bậc. Đặc điểm lớn nhất: đã trải qua giai đoạn tư bản chủ nghĩa phát triển.",
+    "C": "Tính chất: cải biến sâu sắc nhất nhưng phức tạp, lâu dài, khó khăn, gian khổ. Đặc điểm lớn nhất: từ nước nông nghiệp lạc hậu tiến thẳng lên CNXH, không kinh qua giai đoạn phát triển tư bản chủ nghĩa.",
+    "D": "Tính chất và đặc điểm lớn nhất là một, đều chỉ việc bỏ qua tư bản chủ nghĩa."
+   },
+   "correct": "C",
+   "note": "Giải thích: Lý do: giáo trình tách rõ tính chất, đặc điểm, nhiệm vụ của thời kỳ quá độ. Nhiễu chính: A hoán đổi hai khái niệm — đúng kiểu bẫy đã ghi nhận trong data. Nguồn: Giáo trình C3 mục II.3.a tr.98–99; data Moodle C3 lần 2 câu 19 (ghi chú chưa chắc chắn)."
+  },
+  {
+   "number": 28,
+   "chapter": 4,
+   "question": "Cặp phân biệt nào đúng giữa “dân là chủ” và “dân làm chủ”?",
+   "options": {
+    "A": "“Dân là chủ” là quyền và nghĩa vụ của dân; “dân làm chủ” là vị thế của dân.",
+    "B": "Hai cụm hoàn toàn đồng nghĩa, dùng thay nhau trong mọi câu hỏi.",
+    "C": "“Dân làm chủ” có nghĩa dân chỉ có quyền, không có nghĩa vụ công dân.",
+    "D": "“Dân là chủ” xác định vị thế, địa vị chủ thể tối cao của dân đối với quyền lực; “dân làm chủ” nhấn mạnh quyền lợi và nghĩa vụ của dân với tư cách người chủ."
+   },
+   "correct": "D",
+   "note": "Giải thích: Lý do: “dân là chủ” khẳng định mọi quyền lực thuộc về nhân dân; “dân làm chủ” gắn quyền lợi làm chủ với nghĩa vụ làm tròn bổn phận công dân. Nhiễu chính: A hoán đổi hai vế — bẫy đã sửa trong data. Nguồn: Giáo trình C4 tr.133, 136; flashcard drive-c4-017, drive-c4-018."
+  },
+  {
+   "number": 29,
+   "chapter": 5,
+   "question": "Một đơn vị tự nhận \"đoàn kết tốt\" vì không ai phê bình ai, mọi ý kiến đều xuôi chiều. Theo Hồ Chí Minh, nhận định đúng là gì?",
+   "options": {
+    "A": "Đó là đoàn kết thật sự vì không có mâu thuẫn",
+    "B": "Đó chưa phải đoàn kết thật sự; đoàn kết phải gắn với đấu tranh, phê bình cái sai trên lập trường thân ái",
+    "C": "Đó là đoàn kết thật sự nếu mục đích chung đã nhất trí",
+    "D": "Chỉ cần thêm khoan dung, độ lượng là thành đoàn kết thật sự"
+   },
+   "correct": "B",
+   "note": "Giải thích: Đoàn kết thật sự là mục đích và lập trường đều nhất trí, vừa đoàn kết vừa đấu tranh, học cái tốt, phê bình cái sai thân ái vì nước, vì dân; phải ngăn ngừa đoàn kết xuôi chiều. A/C bỏ mất vế đấu tranh; D lấy một điều kiện khác (khoan dung) thay cho yêu cầu phê bình. Nguồn: GT C5 I.4b tr.165–166; data C5 lần 1 câu 13."
+  },
+  {
+   "number": 30,
+   "chapter": 6,
+   "question": "Một chương trình rèn luyện đạo đức chỉ tập trung phê phán, xử lý biểu hiện suy thoái mà không xây dựng chuẩn mực, giá trị mới; người đứng đầu nói hay nhưng làm ngược lời nói. Chương trình này vi phạm những nguyên tắc nào?",
+   "options": {
+    "A": "Chỉ vi phạm tu dưỡng đạo đức suốt đời",
+    "B": "Vi phạm xây đi đôi với chống (chống không nhằm xây, không lấy xây làm chính) và nói đi đôi với làm, nêu gương về đạo đức",
+    "C": "Không vi phạm nguyên tắc nào vì chống suy thoái là đủ",
+    "D": "Chỉ vi phạm tinh thần quốc tế trong sáng"
+   },
+   "correct": "B",
+   "note": "Giải thích: Xây đi đôi với chống đòi hỏi chống nhằm mục đích xây, lấy xây làm chính; nói đi đôi với làm, nêu gương là nguyên tắc quan trọng bậc nhất, đối lập đạo đức giả. A không khớp dấu hiệu trong tình huống; C phủ nhận yêu cầu xây; D nhầm chuẩn mực với nguyên tắc. Nguồn: GT C6 II.3 tr.212–216."
+  },
+  {
+   "number": 31,
+   "chapter": 1,
+   "question": "Khi nghiên cứu một luận điểm của Hồ Chí Minh, một nhóm tách luận điểm đó khỏi mối liên hệ với độc lập, tự do, dân chủ và chủ nghĩa xã hội rồi kết luận về toàn bộ tư tưởng của Người. Lỗi phương pháp chính là gì?",
+   "options": {
+    "A": "Vi phạm quan điểm toàn diện và hệ thống vì tách một yếu tố khỏi hệ thống xung quanh hạt nhân cốt lõi.",
+    "B": "Vi phạm quan điểm lịch sử – cụ thể vì không xếp luận điểm theo năm xuất bản.",
+    "C": "Vi phạm thống nhất tính đảng và tính khoa học vì dùng quá nhiều luận cứ.",
+    "D": "Không có lỗi, vì mỗi luận điểm đều tự đủ để kết luận về toàn bộ hệ thống."
+   },
+   "correct": "A",
+   "note": "Giải thích: Lý do đúng: nghiên cứu tổng thể hay từng bộ phận đều phải quán triệt mối liên hệ qua lại trong hệ thống xung quanh hạt nhân cốt lõi; tách một yếu tố khỏi hệ thống sẽ hiểu sai. Vì sao nhiễu chính sai: B, C nêu dấu hiệu không phải lỗi chính trong tình huống; D trái trực tiếp giáo trình. Nguồn: GT C1, III.1d, tr.22–23."
+  },
+  {
+   "number": 32,
+   "chapter": 2,
+   "question": "Một học sinh viết: “Sau năm 1930, quan điểm của Hồ Chí Minh được chấp nhận ngay và không gặp thử thách nào; đến năm 1941 Người mới đặt vấn đề độc lập dân tộc.” Câu viết sai ở đâu?",
+   "options": {
+    "A": "Sai cả hai ý: Cương lĩnh đầu tiên từng bị phê phán là “hữu khuynh”, “dân tộc chủ nghĩa” trong thời kỳ 1930–1941; ngọn cờ độc lập dân tộc và chủ nghĩa xã hội đã được giương cao từ Cương lĩnh đầu năm 1930, còn năm 1941 là đặt nhiệm vụ giải phóng dân tộc lên hàng đầu trong điều kiện mới.",
+    "B": "Chỉ sai ý thứ nhất, vì độc lập dân tộc chưa hề xuất hiện trước 1941.",
+    "C": "Chỉ sai ý thứ hai, vì sau 1930 không có phê phán nào.",
+    "D": "Không sai ý nào."
+   },
+   "correct": "A",
+   "note": "Giải thích: Lý do đúng: thời kỳ 1930–1941 là vượt qua thử thách, giữ vững đường lối; Cương lĩnh 1930 đã giương cao độc lập dân tộc và chủ nghĩa xã hội; Hội nghị Trung ương tháng 5/1941 đặt giải phóng dân tộc lên hàng đầu. Vì sao nhiễu chính sai: B, C phủ nhận một nửa sự kiện giáo trình nêu; D chấp nhận cả hai sai lệch. Nguồn: GT C2, II.3–II.4, tr.50–54."
+  },
+  {
+   "number": 33,
+   "chapter": 3,
+   "question": "Khi học tập kinh nghiệm xây dựng CNXH của các nước anh em, cách làm nào đúng nguyên tắc Hồ Chí Minh nêu trong thời kỳ quá độ?",
+   "options": {
+    "A": "Áp dụng nguyên xi mô hình nước bạn vì đó là mô hình đã thành công.",
+    "B": "Không học tập gì của nước ngoài để giữ độc lập tuyệt đối.",
+    "C": "Đoàn kết, học tập kinh nghiệm nhưng vận dụng sáng tạo, không áp đặt máy móc, phù hợp điều kiện Việt Nam.",
+    "D": "Chỉ học kinh nghiệm kinh tế, bỏ qua độc lập dân tộc."
+   },
+   "correct": "C",
+   "note": "Giải thích: Lý do: nguyên tắc thứ ba của xây dựng CNXH trong quá độ; Hồ Chí Minh khẳng định không thể giống Liên Xô, có thể đi con đường khác. Nhiễu chính: A là phương án sai kinh điển “thực hiện theo mô hình các nước XHCN anh em”. Nguồn: Giáo trình C3 mục II.3.b tr.102; 87 câu 34."
+  },
+  {
+   "number": 34,
+   "chapter": 4,
+   "question": "Một cán bộ nói: “Quyền lực nhà nước là quyền của cơ quan tôi, nhân dân đã bầu thì không còn quyền kiểm soát nữa.” Quan điểm này sai ở điểm cốt lõi nào?",
+   "options": {
+    "A": "Sai vì nhân dân chỉ được kiểm soát sau khi Nhà nước cho phép.",
+    "B": "Đúng, vì bầu cử là chuyển giao vĩnh viễn quyền lực.",
+    "C": "Sai vì quyền lực nhà nước thuộc về riêng Đảng, nhân dân không liên quan.",
+    "D": "Sai vì quyền lực nhà nước là thừa ủy quyền của nhân dân; nhân dân có quyền kiểm soát, phê bình Nhà nước và bãi miễn đại biểu do mình bầu ra."
+   },
+   "correct": "D",
+   "note": "Giải thích: Lý do: tự bản thân Nhà nước không có quyền lực, quyền lực do nhân dân ủy thác; cán bộ là công bộc, đầy tớ của dân. Nhiễu chính: B biến ủy quyền thành chuyển giao vĩnh viễn; C tách Đảng khỏi nhân dân, trái quan hệ máu thịt. Nguồn: Giáo trình C4 tr.134–135; 87 câu 45."
+  },
+  {
+   "number": 35,
+   "chapter": 5,
+   "question": "Ghép ngọn cờ với đối tượng đoàn kết quốc tế. Bộ ghép nào đúng?",
+   "options": {
+    "A": "Phong trào cộng sản và công nhân quốc tế — hòa bình, chống chiến tranh xâm lược; các dân tộc — độc lập dân tộc gắn liền với chủ nghĩa xã hội; lực lượng tiến bộ — độc lập, tự do, bình đẳng giữa các dân tộc",
+    "B": "Phong trào cộng sản và công nhân quốc tế — độc lập dân tộc gắn liền với chủ nghĩa xã hội; các dân tộc — độc lập, tự do, quyền bình đẳng giữa các dân tộc; lực lượng tiến bộ — hòa bình, chống chiến tranh xâm lược",
+    "C": "Phong trào cộng sản và công nhân quốc tế — độc lập, tự do, bình đẳng giữa các dân tộc; các dân tộc — hòa bình, chống chiến tranh xâm lược; lực lượng tiến bộ — độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+    "D": "Cả ba đối tượng cùng một ngọn cờ độc lập dân tộc gắn liền với chủ nghĩa xã hội"
+   },
+   "correct": "B",
+   "note": "Giải thích: Ba đối tượng, ba ngọn cờ khác nhau trong cùng nguyên tắc thống nhất mục tiêu, lợi ích, có lý, có tình. A và C hoán đổi ngọn cờ giữa các đối tượng; D xóa mất sự phân biệt đối tượng. Nguồn: GT C5 II.3a tr.177–179; bộ 87 câu 57, 63."
+  },
+  {
+   "number": 36,
+   "chapter": 6,
+   "question": "Nhận định nào đúng về con người trong tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Con người chỉ là mục tiêu của cách mạng, không phải động lực vì động lực là kinh tế",
+    "B": "Con người chỉ là động lực, còn mục tiêu là độc lập dân tộc nên không cần giải phóng con người",
+    "C": "Con người vừa là mục tiêu — qua giải phóng dân tộc, xã hội, giai cấp, con người — vừa là động lực, vốn quý nhất, nhân tố quyết định thành công của cách mạng",
+    "D": "Xây dựng con người nên chờ kinh tế, văn hóa phát triển xong mới tiến hành"
+   },
+   "correct": "C",
+   "note": "Giải thích: Mục tiêu cụ thể hóa qua bốn giải phóng gắn chặt, nối tiếp; động lực là nhân dân sáng tạo lịch sử. A/B tách một chiều mục tiêu – động lực; D trái yêu cầu xây dựng con người ngay từ đầu, thường xuyên suốt tiến trình, không chờ đợi. Nguồn: GT C6 III.2–3 tr.221–224."
+  },
+  {
+   "number": 37,
+   "chapter": 2,
+   "question": "Phân biệt nào đúng về giá trị tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Đối với Việt Nam, giá trị chỉ là di sản văn hóa; đối với nhân loại, giá trị là nền tảng tư tưởng của Đảng.",
+    "B": "Giá trị đối với Việt Nam và nhân loại hoàn toàn giống nhau nên không cần phân biệt.",
+    "C": "Đối với cách mạng Việt Nam, tư tưởng Hồ Chí Minh đưa giải phóng dân tộc đến thắng lợi, bắt đầu xây dựng xã hội mới và là nền tảng tư tưởng, kim chỉ nam; đối với nhân loại, nó góp phần mở ra con đường giải phóng dân tộc gắn với tiến bộ xã hội và đấu tranh vì độc lập, dân chủ, hòa bình, hợp tác, phát triển.",
+    "D": "Giá trị chỉ thuộc quá khứ, không còn vai trò trong đổi mới và hội nhập."
+   },
+   "correct": "C",
+   "note": "Giải thích: Lý do đúng: đúng hai mục giá trị của giáo trình. Vì sao nhiễu chính sai: A hoán đổi/thu hẹp; B xóa cấu trúc phân biệt; D trái khẳng định hệ thống mở, tiếp tục vận dụng trong đổi mới và vai trò trong hội nhập. Nguồn: GT C2, III.1–III.2, tr.59–64."
+  },
+  {
+   "number": 38,
+   "chapter": 3,
+   "question": "Điều nào sau đây không thuộc ba điều kiện bảo đảm độc lập dân tộc gắn liền với CNXH?",
+   "options": {
+    "A": "Thay khối đại đoàn kết toàn dân bằng lực lượng của riêng một giai cấp.",
+    "B": "Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng.",
+    "C": "Củng cố, tăng cường khối đại đoàn kết dân tộc, nền tảng là liên minh công – nông.",
+    "D": "Đoàn kết, gắn bó chặt chẽ với cách mạng thế giới."
+   },
+   "correct": "A",
+   "note": "Giải thích: Lý do: ba điều kiện là lãnh đạo của Đảng, đại đoàn kết dân tộc nền tảng công – nông, đoàn kết quốc tế, gắn bó chặt chẽ với nhau. Nhiễu chính: A thu hẹp lực lượng, trái điều kiện thứ hai. Nguồn: Giáo trình C3 mục III.3 tr.106–107.### Chương 4 — 7 câu"
+  },
+  {
+   "number": 39,
+   "chapter": 4,
+   "question": "Vì sao Nhà nước pháp quyền theo Hồ Chí Minh không chỉ là “pháp luật nghiêm khắc để trừng phạt”?",
+   "options": {
+    "A": "Vì Nhà nước pháp quyền không cần Hiến pháp.",
+    "B": "Vì pháp quyền nhân nghĩa đòi hỏi pháp luật tôn trọng, bảo đảm quyền con người, có tính nhân văn, khuyến thiện, nghiêm minh nhưng khách quan, công bằng, lấy giáo dục, cảm hóa làm căn bản.",
+    "C": "Vì pháp luật chỉ áp dụng với nhân dân, không áp dụng với cán bộ.",
+    "D": "Vì thượng tôn pháp luật có nghĩa bỏ qua đạo đức trong quản lý xã hội."
+   },
+   "correct": "B",
+   "note": "Giải thích: Lý do: pháp quyền gồm hợp hiến, hợp pháp; thượng tôn pháp luật; pháp quyền nhân nghĩa — pháp luật vì con người, kết hợp pháp luật và đạo đức. Nhiễu chính: D ngược điểm đặc sắc kết hợp pháp luật – đạo đức. Nguồn: Giáo trình C4 mục II.2 tr.138–143."
+  },
+  {
+   "number": 40,
+   "chapter": 5,
+   "question": "Một nước nhận được nhiều ủng hộ quốc tế nhưng nội lực yếu, đường lối thiếu độc lập, tự chủ. Theo nguyên tắc đoàn kết quốc tế của Hồ Chí Minh, kết luận đúng là gì?",
+   "options": {
+    "A": "Ủng hộ quốc tế đủ thay thế nội lực vì ngoại lực là nhân tố quyết định",
+    "B": "Nên cắt đứt đoàn kết quốc tế để chỉ dựa vào sức mình",
+    "C": "Đoàn kết quốc tế chỉ phát huy tác dụng thông qua nội lực; nội lực mới là nhân tố quyết định nên phải tự lực cánh sinh, có đường lối độc lập, tự chủ",
+    "D": "Chỉ cần ngoại giao khéo léo là tiếng sẽ lớn, không cần thực lực"
+   },
+   "correct": "C",
+   "note": "Giải thích: Đoàn kết quốc tế nhằm tăng thêm nội lực; nội lực quyết định, ngoại sinh chỉ phát huy qua nội lực; thực lực là chiêng, ngoại giao là tiếng. A đảo vai trò nội/ngoại lực; B bỏ mất yêu cầu kết hợp sức mạnh dân tộc với sức mạnh thời đại; D đảo chiêng và tiếng. Nguồn: GT C5 II.3b tr.179; II.1 tr.169–170."
+  }
+ ]
+}

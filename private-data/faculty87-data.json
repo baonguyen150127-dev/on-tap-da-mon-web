@@ -1,0 +1,1403 @@
+{
+ "note": "Đáp án suy từ giáo trình + ghi chú ôn tập cũ, KHÔNG phải đáp án chính thức của khoa. Rà soát 27/12/2026: Câu 52 đã chốt C (kỷ luật nghiêm minh, tự giác); còn 1 câu chưa chắc: Câu 84 đề lỗi (cả 4 nhận định đúng, số sai=0 không có trong phương án; chọn D theo ý đồ đề minh họa gốc 4 đúng).",
+ "total": 87,
+ "sure": 86,
+ "uncertain": 1,
+ "uncertain_numbers": [
+  84
+ ],
+ "items": [
+  {
+   "number": 1,
+   "chapter": 1,
+   "question": "“Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại…”. Định nghĩa trên được viết trong văn kiện nào của Đảng?",
+   "options": {
+    "A": "Đại hội VII (6/1991)",
+    "B": "Đại hội VI (12/1986)",
+    "C": "Đại hội VIII (6/1996)",
+    "D": "Đại hội IX (4/2001)"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md. Đã sửa 27/12/2026 đối chiếu giáo trình: định nghĩa trong văn kiện Đại hội IX (4/2001), không phải Đại hội VII.",
+   "correct_text": "Đại hội IX (4/2001)"
+  },
+  {
+   "number": 2,
+   "chapter": 1,
+   "question": "Để nghiên cứu, học tập tư tưởng Hồ Chí Minh, cần phải quán triệt những quan điểm nào?",
+   "options": {
+    "A": "Quan điểm toàn diện và hệ thống; Quan điểm lịch sử- cụ thể; Quan điểm phát triển",
+    "B": "Quan điểm toàn diện và phát triển, Quan điểm biện luận dựa trên chứng cứ",
+    "C": "Quan điểm toàn diện và hệ thống; Quan điểm kế thừa có hệ thống",
+    "D": "Quan điểm kế thừa và phát triển; Quan điểm toàn diện và hệ thống; Quan điểm lịch sử - cụ thể"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Quan điểm kế thừa và phát triển; Quan điểm toàn diện và hệ thống; Quan điểm lịch sử - cụ thể"
+  },
+  {
+   "number": 3,
+   "chapter": 1,
+   "question": "Theo định nghĩa trong Văn kiện Đại hội đại biểu toàn quốc lần thứ XI, Tư tưởng Hồ Chí Minh \"mãi mãi soi đường cho ..................... của nhân dân ta giành thắng lợi\". Điền cụm từ thích hợp vào chỗ trống.",
+   "options": {
+    "A": "Cuộc đấu tranh",
+    "B": "Công cuộc đổi mới",
+    "C": "Cuộc chiến đấu",
+    "D": "Sự nghiệp cách mạng"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Sự nghiệp cách mạng"
+  },
+  {
+   "number": 4,
+   "chapter": 1,
+   "question": "Tại Đại hội Đại biểu toàn quốc lần thứ mấy, lần đầu tiên Đảng Cộng sản Việt Nam khẳng định: “Đảng lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động”?",
+   "options": {
+    "A": "Đại hội XII (1/2016)",
+    "B": "Đại hội VII (6/1991)",
+    "C": "Đại hội II (2/1951)",
+    "D": "Đại hội IV (12/1976)"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Đại hội VII (6/1991)"
+  },
+  {
+   "number": 5,
+   "chapter": 1,
+   "question": "Hồ Chí Minh được Đại hội đồng UNESCO ra Nghị quyết công nhận là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất Việt Nam vào năm nào?",
+   "options": {
+    "A": "1987",
+    "B": "1980",
+    "C": "2000",
+    "D": "1975"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "1987"
+  },
+  {
+   "number": 6,
+   "chapter": 1,
+   "question": "Nguyên tắc phương pháp luận nào trong nghiên cứu tư tưởng Hồ Chí Minh cho thấy: “Nghiên cứu, học tập tư tưởng Hồ Chí Minh cần phải quán triệt tư tưởng lý luận gắn liền với thực tiễn, học đi đôi với hành, phải biết vận dụng những kiến thức đã học vào cuộc sống, thực tiễn, phục vụ cho sự nghiệp cách mạng của đất nước”?",
+   "options": {
+    "A": "Quan điểm lịch sử – cụ thể",
+    "B": "Quan điểm kế thừa và phát triển",
+    "C": "Bảo đảm sự thống nhất nguyên tắc tính Đảng và tính khoa học",
+    "D": "Quan điểm thực tiễn và nguyên tắc lý luận gắn liền với thực tiễn"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Quan điểm thực tiễn và nguyên tắc lý luận gắn liền với thực tiễn"
+  },
+  {
+   "number": 7,
+   "chapter": 1,
+   "question": "Để tránh căn bệnh “Lý luận suông”, cần áp dụng dụng phương pháp luận nào trong quá trình nghiên cứu tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Quan điểm toàn diện và hệ thống",
+    "B": "Thống nhất tính đảng và tính khoa học",
+    "C": "Thống nhất lý luận và thực tiễn",
+    "D": "Quan điểm lịch sử và cụ thể"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Thống nhất lý luận và thực tiễn"
+  },
+  {
+   "number": 8,
+   "chapter": 1,
+   "question": "Nội dung cốt lõi nhất trong tư tưởng Hồ Chí Minh là tư tưởng về nội dung gì?",
+   "options": {
+    "A": "Chủ nghĩa xã hội",
+    "B": "Cách mạng giải phóng dân tộc",
+    "C": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+    "D": "Đảng cầm quyền"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội"
+  },
+  {
+   "number": 9,
+   "chapter": 1,
+   "question": "Một sinh viên nhận định: “Muốn hiểu Tư tưởng Hồ Chí Minh về đại đoàn kết dân tộc, chỉ cần đọc các bài viết của Người về đại đoàn kết, không cần tìm hiểu hoạt động thực tiễn của Người”. Theo phương pháp nghiên cứu tư tưởng Hồ Chí Minh, nhận định này cần được điều chỉnh như thế nào?",
+   "options": {
+    "A": "Hoàn toàn đúng vì tác phẩm viết là nguồn duy nhất có giá trị khoa học",
+    "B": "Chỉ cần nghiên cứu tiểu sử Hồ Chí Minh, không cần đọc văn bản",
+    "C": "Chỉ cần khảo sát ý kiến của sinh viên về đại đoàn kết dân tộc",
+    "D": "Cần kết hợp phân tích văn bản với nghiên cứu hoạt động thực tiễn, vì tư tưởng của Người còn thể hiện qua quá trình chỉ đạo cách mạng và cuộc sống hoạt động"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Cần kết hợp phân tích văn bản với nghiên cứu hoạt động thực tiễn, vì tư tưởng của Người còn thể hiện qua quá trình chỉ đạo cách mạng và cuộc sống hoạt động"
+  },
+  {
+   "number": 10,
+   "chapter": 1,
+   "question": "Khi học nội dung về sự thống nhất giữa lý luận và thực tiễn, một sinh viên chỉ ghi nhớ các khái niệm nhưng không thử vận dụng chúng để phân tích một vấn đề thực tế trong học tập. Vận dụng các nguyên tắc phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh vào thực tế học tập, sinh viên nên làm gì?",
+   "options": {
+    "A": "Tiếp tục ghi nhớ thêm nhiều định nghĩa để thay thế cho việc vận dụng",
+    "B": "Bỏ qua lý luận và chỉ giải quyết vấn đề bằng kinh nghiệm cá nhân",
+    "C": "Đem kiến thức lý luận áp dụng vào phân tích vấn đề thực tế, đồng thời dùng thực tiễn để kiểm nghiệm và làm sâu sắc nhận thức lý luận",
+    "D": "Chỉ tập trung đọc thêm tài liệu lý luận"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Đem kiến thức lý luận áp dụng vào phân tích vấn đề thực tế, đồng thời dùng thực tiễn để kiểm nghiệm và làm sâu sắc nhận thức lý luận"
+  },
+  {
+   "number": 11,
+   "chapter": 2,
+   "question": "Nguồn gốc nào đóng vai trò trang bị thế giới quan và phương pháp luận cho tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Nhân tố chủ quan",
+    "B": "Chủ nghĩa Mác – Lênin",
+    "C": "Tinh hoa văn hóa nhân loại",
+    "D": "Chủ nghĩa yêu nước Việt Nam"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Chủ nghĩa Mác – Lênin"
+  },
+  {
+   "number": 12,
+   "chapter": 2,
+   "question": "Tháng 7/1920, Hồ Chí Minh đọc tác phẩm nào của V.I. Lênin?",
+   "options": {
+    "A": "Sơ thảo lần thứ nhất luận cương về vấn đề dân tộc",
+    "B": "Tuyên ngôn của Đảng Cộng sản",
+    "C": "Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa",
+    "D": "Vấn đề ruộng đất"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa"
+  },
+  {
+   "number": 13,
+   "chapter": 2,
+   "question": "Chủ nghĩa Tam Dân mà Hồ Chí Minh tiếp thu là của ai?",
+   "options": {
+    "A": "Chu Ân Lai",
+    "B": "Tôn Trung Sơn",
+    "C": "Mao Trạch Đông",
+    "D": "Lưu Thiếu Kỳ"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Tôn Trung Sơn"
+  },
+  {
+   "number": 14,
+   "chapter": 2,
+   "question": "Hồ Chí Minh đã phê phán con đường cứu nước của ai là “Đuổi hổ cửa trước, rước beo cửa sau”?",
+   "options": {
+    "A": "Phan Châu Trinh",
+    "B": "Phan Bội Châu",
+    "C": "Hàm Nghi",
+    "D": "Hoàng Hoa Thám"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Phan Bội Châu"
+  },
+  {
+   "number": 15,
+   "chapter": 2,
+   "question": "Nhận định nào sau đây sai?",
+   "options": {
+    "A": "Nguyễn Tất Thành ra đi tìm đường cứu nước từ bến cảng Nhà rồng vào ngày 5/6/1911",
+    "B": "Tiếng Hán là ngoại ngữ đầu tiên mà Hồ Chí Minh học",
+    "C": "Người thầy đầu tiên của Hồ Chí Minh là Nguyễn Sinh Sắc",
+    "D": "Nguyễn Ái Quốc là người Cộng sản thứ hai của Việt Nam"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Nguyễn Ái Quốc là người cộng sản đầu tiên của Việt Nam (Đại hội Tours 12/1920), nên D sai.",
+   "correct_text": "Nguyễn Ái Quốc là người Cộng sản thứ hai của Việt Nam"
+  },
+  {
+   "number": 16,
+   "chapter": 2,
+   "question": "Đâu là nội dung thuộc về nhân tố chủ quan hình thành tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Lý tưởng sống cao cả, đạo đức và trí tuệ của Hồ Chí Minh",
+    "B": "Kinh tế Việt Nam những năm cuối thế kỷ XIX còn nghèo nàn, lạc hậu",
+    "C": "Những giá trị truyền thống tốt đẹp của quê hương, dân tộc",
+    "D": "Chủ nghĩa yêu nước Việt Nam"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Lý tưởng sống cao cả, đạo đức và trí tuệ của Hồ Chí Minh"
+  },
+  {
+   "number": 17,
+   "chapter": 2,
+   "question": "Trong quá trình hình thành và phát triển tư tưởng Hồ Chí Minh, thời kỳ 1941- 1969 được xem là thời kỳ gì?",
+   "options": {
+    "A": "Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta",
+    "B": "Tìm thấy con đường cứu nước, giải phóng dân tộc",
+    "C": "Hình thành về cơ bản tư tưởng về cách mạng Việt Nam",
+    "D": "Vượt qua thử thách, giữ vững đường lối, phương pháp cách mạng Việt Nam đúng đắn, sáng tạo"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta"
+  },
+  {
+   "number": 18,
+   "chapter": 2,
+   "question": "Tác phẩm Bản án chế độ thực dân Pháp của Hồ Chí Minh lần đầu được xuất bản khi nào?",
+   "options": {
+    "A": "1924",
+    "B": "1926",
+    "C": "1923",
+    "D": "1925"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "1925"
+  },
+  {
+   "number": 19,
+   "chapter": 2,
+   "question": "Nhận định nào sau đây sai?",
+   "options": {
+    "A": "Ngày 19/12/1946, với tư thế sẵn sàng và lòng tin sắt đá vào cuộc kháng chiến trường kỳ, gian khổ nhưng nhất định thắng lợi, Hồ Chí Minh đã phát động cuộc kháng chiến toàn quốc chống thực dân Pháp",
+    "B": "Năm 1930, Hồ Chí Minh gia nhập Đảng Xã hội của giai cấp công nhân Pháp",
+    "C": "Năm 1911, Nguyễn Tất Thành rời Tổ quốc sang phương Tây tìm đường cứu nước",
+    "D": "Năm 1919, thay mặt những người yêu nước Việt Nam tại Pháp, Nguyễn Ái Quốc gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Versaille đòi chính phủ Pháp thừa nhận các quyền tự do, dân chủ và bình đẳng của nhân dân Việt Nam"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Năm 1930, Hồ Chí Minh gia nhập Đảng Xã hội của giai cấp công nhân Pháp"
+  },
+  {
+   "number": 20,
+   "chapter": 2,
+   "question": "Nhận định nào sau đây sai?",
+   "options": {
+    "A": "Hồ Chí Minh bắt đầu viết bản Di chúc vào năm 1965",
+    "B": "Trong bản Tuyên ngôn Độc lập công bố vào ngày 2/9/1945, Chủ tịch Hồ Chí Minh đã nhắc tới tuyên ngôn của Mỹ và Pháp",
+    "C": "Nguyễn Tất Thành vào Đảng Xã hội Pháp vào năm 1919",
+    "D": "Chủ tịch Hồ Chí Minh phát động cuộc kháng chiến toàn quốc chống thực dân Pháp vào ngày 19/12/1945"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Chủ tịch Hồ Chí Minh phát động cuộc kháng chiến toàn quốc chống thực dân Pháp vào ngày 19/12/1945"
+  },
+  {
+   "number": 21,
+   "chapter": 2,
+   "question": "Cương lĩnh chính trị do Hồ Chí Minh khởi thảo giương cao ngọn cờ gì?",
+   "options": {
+    "A": "Độc lập dân tộc và chủ nghĩa xã hội",
+    "B": "Chủ nghĩa xã hội và giải phóng con người",
+    "C": "Độc lập, tự do và hạnh phúc",
+    "D": "Độc lập dân tộc"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Độc lập dân tộc và chủ nghĩa xã hội"
+  },
+  {
+   "number": 22,
+   "chapter": 2,
+   "question": "Việc Hồ Chí Minh tiếp thu tư tưởng trọng đạo đức của Nho giáo trong việc tu dưỡng, rèn luyện đạo đức con người thể hiện cách tiếp cận nào?",
+   "options": {
+    "A": "Kế thừa có chọn lọc những giá trị tích cực để vận dụng vào thực tiễn cách mạng",
+    "B": "Phủ nhận toàn bộ các giá trị văn hóa phương Đông",
+    "C": "Đề cao và tuyệt đối hóa giá trị của Nho giáo",
+    "D": "Tiếp thu nguyên vẹn mọi giáo lý tôn giáo"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Kế thừa có chọn lọc những giá trị tích cực để vận dụng vào thực tiễn cách mạng"
+  },
+  {
+   "number": 23,
+   "chapter": 2,
+   "question": "Từ việc nghiên cứu cơ sở hình thành tư tưởng Hồ Chí Minh, em rút ra bài học cần phát huy nhân tố chủ quan nào để nhận thức tốt thế giới khách quan?",
+   "options": {
+    "A": "Cần tách nhân tố chủ quan ra khỏi thế giới khách quan",
+    "B": "Cần có tinh thần thoát ràng buộc danh lợi, sống giản dị và gắn bó với thiên nhiên",
+    "C": "Cần có bản lĩnh tư duy độc lập, tự chủ, sáng tạo và ý chí, nghị lực to lớn song hành lý tưởng sống đúng đắn",
+    "D": "Cần theo chủ nghĩa vị kỷ dân tộc"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Cần có bản lĩnh tư duy độc lập, tự chủ, sáng tạo và ý chí, nghị lực to lớn song hành lý tưởng sống đúng đắn"
+  },
+  {
+   "number": 24,
+   "chapter": 2,
+   "question": "Có ý kiến cho rằng tư tưởng Hồ Chí Minh chỉ là sự sao chép lại chủ nghĩa Mác- Lênin. Đâu là việc đúng mà bạn nên làm khi nghe ý kiến đó?",
+   "options": {
+    "A": "Dùng kiến thức, lập luận và minh chứng để làm rõ những quan điểm của Hồ Chí Minh thể hiện sự kế thừa có bổ sung, sáng tạo so với lý luận Chủ nghĩa Mác- Lênin",
+    "B": "Đồng ý với ý kiến đó",
+    "C": "Khẳng định Hồ Chí Minh không tiếp thu gì từ chủ nghĩa Mác – Lênin, Hồ Chí Minh hoàn toàn dựa vào những giá trị truyền thống phương Đông, đặc biệt là của Việt Nam để xây dựng hệ thống quan điểm",
+    "D": "Tỏ thái độ không quan tâm, sao cũng được"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 2; đối chiếu ghi chú TTHCM_On_tap_C2 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Dùng kiến thức, lập luận và minh chứng để làm rõ những quan điểm của Hồ Chí Minh thể hiện sự kế thừa có bổ sung, sáng tạo so với lý luận Chủ nghĩa Mác- Lênin"
+  },
+  {
+   "number": 25,
+   "chapter": 3,
+   "question": "Theo Hồ Chí Minh, độc lập, tự do là quyền như thế nào?",
+   "options": {
+    "A": "Bất khả xâm phạm của tất cả các cộng đồng trên thế giới",
+    "B": "Thiêng liêng nhất của tất cả các dân tộc ở Đông Dương",
+    "C": "Dành cho tất cả các dân tộc bị áp bức ở Á Đông",
+    "D": "Thiêng liêng và bất khả xâm phạm của tất cả các dân tộc"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Thiêng liêng và bất khả xâm phạm của tất cả các dân tộc"
+  },
+  {
+   "number": 26,
+   "chapter": 3,
+   "question": "Năm 1930, Hồ Chí Minh thể hiện quan điểm gì về độc lập dân tộc qua đoạn xác định mục tiêu của cách mạng Việt Nam là “Làm cho nước Nam được hoàn toàn độc lập…. Thủ tiêu hết các thứ quốc trái…. Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công chia cho dân cày nghèo. Bỏ sưu thuế cho dân cày nghèo…. Thi hành luật ngày làm 8 giờ”?",
+   "options": {
+    "A": "Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc",
+    "B": "Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ",
+    "C": "Độc lập dân tộc phải gắn liền với tự do, hạnh phúc của nhân dân",
+    "D": "Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "Đã chốt 27/12/2026: đoạn trích 1930 với mục tiêu vì dân (chia ruộng cho dân cày nghèo, bỏ sưu thuế, ngày làm 8 giờ) thể hiện độc lập dân tộc gắn liền với tự do, hạnh phúc của nhân dân — đáp án C.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3. Đã sửa 27/12/2026 (đáp án cũ D sai).",
+   "correct_text": "Độc lập dân tộc phải gắn liền với tự do, hạnh phúc của nhân dân"
+  },
+  {
+   "number": 27,
+   "chapter": 3,
+   "question": "“Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy”. Câu nói trên được trích từ tác phẩm nào của Hồ Chí Minh?",
+   "options": {
+    "A": "Tuyên ngôn độc lập",
+    "B": "Lời kêu gọi toàn quốc kháng chiến",
+    "C": "Thư gửi đồng bào Nam Bộ",
+    "D": "Thư kêu gọi Tổng khởi nghĩa"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C3_lan2 (trích Tuyên ngôn Độc lập).",
+   "correct_text": "Tuyên ngôn độc lập"
+  },
+  {
+   "number": 28,
+   "chapter": 3,
+   "question": "Theo Hồ Chí Minh, chủ thể xây dựng chủ nghĩa xã hội là ai?",
+   "options": {
+    "A": "Nhân dân",
+    "B": "Liên minh công - nông",
+    "C": "Nhân dân dưới sự lãnh đạo của Đảng Cộng sản",
+    "D": "Liên minh công – nông dưới sự lãnh đạo của Đảng Cộng sản"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "Đã chốt 27/12/2026 đối chiếu giáo trình Chương 3: chủ thể xây dựng CNXH là nhân dân dưới sự lãnh đạo của Đảng Cộng sản — đáp án C.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Nhân dân dưới sự lãnh đạo của Đảng Cộng sản"
+  },
+  {
+   "number": 29,
+   "chapter": 3,
+   "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc cần tiến hành bằng phương pháp cách mạng nào?",
+   "options": {
+    "A": "Bạo lực cách mạng",
+    "B": "Cải lương",
+    "C": "Bất bạo động",
+    "D": "Ôn hòa"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Bạo lực cách mạng"
+  },
+  {
+   "number": 30,
+   "chapter": 3,
+   "question": "Theo quan điểm của Hồ Chí Minh, mục tiêu về quan hệ xã hội của quá trình xây dựng chủ nghĩa xã hội ở Việt Nam là gì?",
+   "options": {
+    "A": "Phải bảo đảm dân chủ, bình đẳng, văn minh",
+    "B": "Phải đảm bảo độc lập, tự do, hạnh phúc cho nhân dân",
+    "C": "Phải bảo đảm dân chủ, công bằng, văn minh",
+    "D": "Phải đảm bảo dân chủ, khoa học, tiến bộ"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Phải bảo đảm dân chủ, công bằng, văn minh"
+  },
+  {
+   "number": 31,
+   "chapter": 3,
+   "question": "Theo quan điểm của Hồ Chí Minh, chủ nghĩa cộng sản có mấy giai đoạn?",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "2"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "2"
+  },
+  {
+   "number": 32,
+   "chapter": 3,
+   "question": "Theo quan điểm của Hồ Chí Minh, tất cả các động lực của chủ nghĩa xã hội ở Việt Nam đều rất quan trọng và có mối quan hệ biện chứng với nhau. Vậy để thúc đẩy tiến trình cách mạng xã hội chủ nghĩa phải đảm bảo những khía cạnh gì?",
+   "options": {
+    "A": "Lợi ích của dân, dân chủ của dân, sức mạnh đoàn kết toàn dân",
+    "B": "Dân chủ, đoàn kết liên minh công - nông.",
+    "C": "Dân chủ của dân, sức mạnh đoàn kết toàn dân",
+    "D": "Lợi ích của giai cấp công nhân, dân chủ và sức mạnh đoàn kết toàn dân"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Lợi ích của dân, dân chủ của dân, sức mạnh đoàn kết toàn dân"
+  },
+  {
+   "number": 33,
+   "chapter": 3,
+   "question": "Chọn đáp án sai. Theo tư tưởng Hồ Chí Minh:",
+   "options": {
+    "A": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+    "B": "Giải phóng giai cấp làm điều kiện để giải phóng dân tộc",
+    "C": "Giải phóng dân tộc là tiền đề để giải phóng giai cấp",
+    "D": "Dân tộc với giai cấp có quan hệ chặt chẽ với nhau"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Giải phóng giai cấp làm điều kiện để giải phóng dân tộc"
+  },
+  {
+   "number": 34,
+   "chapter": 3,
+   "question": "Chọn đáp án sai. Theo quan điểm của Hồ Chí Minh, đâu là một trong những điều kiện để đảm bảo độc lập dân tộc gắn liền với chủ nghĩa xã hội?",
+   "options": {
+    "A": "Đảm bảo vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng",
+    "B": "Phải củng cố và tăng cường khối đại đoàn kết dân tộc mà nền tảng là liên minh công - nông",
+    "C": "Phải đoàn kết, gắn bó với cách mạng thế giới",
+    "D": "Phải thực hiện theo mô hình của các nước xã hội chủ nghĩa anh, em"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Phải thực hiện theo mô hình của các nước xã hội chủ nghĩa anh, em"
+  },
+  {
+   "number": 35,
+   "chapter": 3,
+   "question": "Hồ Chí Minh đang đề cập đến lĩnh vực nào khi xác định: Chủ nghĩa xã hội là lấy nhà máy, xe lửa, ngân hàng… làm của chung; tư liệu sản xuất thuộc về nhân dân?",
+   "options": {
+    "A": "Chính trị",
+    "B": "Kinh tế",
+    "C": "Xã hội",
+    "D": "Văn hóa"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Kinh tế"
+  },
+  {
+   "number": 36,
+   "chapter": 3,
+   "question": "Chọn đáp án sai. Hồ Chí Minh quan niệm thế nào về cách mạng giải phóng dân tộc trong thời đại mới?",
+   "options": {
+    "A": "Giải phóng dân tộc gắn liền với giải phóng nhân dân lao động và giải phóng giai cấp công nhân",
+    "B": "Phải đi theo con đường cách mạng vô sản",
+    "C": "Là một bộ phận của cách mạng vô sản thế giới",
+    "D": "Phải đi theo con đường cách mạng tư sản"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Phải đi theo con đường cách mạng tư sản"
+  },
+  {
+   "number": 37,
+   "chapter": 3,
+   "question": "Có một người tự xưng là học giả, đưa ra quan điểm “tôn vinh” tư tưởng Hồ Chí Minh, hạ thấp giá trị và vai trò của chủ nghĩa Mác - Lênin đối với cách mạng Việt Nam. Bạn cho rằng quan điểm đó đúng hay sai? Vì sao?",
+   "options": {
+    "A": "Sai, vì cách mạng Việt Nam chủ yếu dựa vào lý luận chủ nghĩa Mác - Lênin đề giành độc lập nên cần tôn vinh chủ nghĩa Mác - Lênin hơn",
+    "B": "Hoàn toàn sai, vì cách mạng Việt Nam dưới sự lãnh đạo của Đảng Cộng sản Việt Nam giành được thắng lợi dựa trên cả 2 cơ sở lý luận là tư tưởng Hồ Chí Minh và chủ nghĩa Mác – Lênin",
+    "C": "Hoàn toàn đúng, vì họ là học giả và lời họ nói chắc chắn đúng",
+    "D": "Đúng, vì cách mạng Việt Nam chủ yếu dựa vào tư tưởng Hồ Chí Minh để giành độc lập dân tộc, còn chủ nghĩa Mác – Lênin chỉ phù hợp với cách mạng ở Nga và các nước châu Âu"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Hoàn toàn sai, vì cách mạng Việt Nam dưới sự lãnh đạo của Đảng Cộng sản Việt Nam giành được thắng lợi dựa trên cả 2 cơ sở lý luận là tư tưởng Hồ Chí Minh và chủ nghĩa Mác – Lênin"
+  },
+  {
+   "number": 38,
+   "chapter": 3,
+   "question": "Đâu là một trong những đặc điểm của hệ thống chính trị ở Việt Nam, thể hiện sự vận dụng tư tưởng Hồ Chí Minh về độc lập dân tộc gắn liền với chủ nghĩa xã hội?",
+   "options": {
+    "A": "Tính nhất nguyên và đa nguyên",
+    "B": "Tính nhất nguyên và tính thống nhất dưới sự lãnh đạo của Đảng Cộng sản Việt Nam",
+    "C": "Tính đa nguyên và tính thống nhất dưới sự lãnh đạo của Đảng Cộng sản Việt Nam",
+    "D": "Tính đa nguyên, đa đảng"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Tính nhất nguyên và tính thống nhất dưới sự lãnh đạo của Đảng Cộng sản Việt Nam"
+  },
+  {
+   "number": 39,
+   "chapter": 4,
+   "question": "Ai chủ trì hội nghị hợp nhất 3 tổ chức cộng sản của nước ta?",
+   "options": {
+    "A": "Lê Hồng Phong",
+    "B": "Nguyễn Ái Quốc",
+    "C": "Trần Phú",
+    "D": "Trịnh Đình Cửu"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C4_lan1 (câu trùng nguyên văn).",
+   "correct_text": "Nguyễn Ái Quốc"
+  },
+  {
+   "number": 40,
+   "chapter": 4,
+   "question": "“Đảng không phải là một tổ chức để làm quan phát tài. Nó phải làm tròn nhiệm vụ giải phóng dân tộc, làm cho Tổ quốc giàu mạnh, đồng bào sung sướng”. Luận điểm trên được viết trong các tác phẩm nào của Hồ Chí Minh ?",
+   "options": {
+    "A": "Thường thức chính trị (1953)",
+    "B": "Sửa đổi lối làm việc (1947)",
+    "C": "Đời sống mới (1947)",
+    "D": "Đạo đức cách mạng (1958)"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Trích Sửa đổi lối làm việc (1947), phần Tư cách của Đảng chân chính cách mạng.",
+   "correct_text": "Sửa đổi lối làm việc (1947)"
+  },
+  {
+   "number": 41,
+   "chapter": 4,
+   "question": "Đảng cộng sản Việt Nam ra đời ngày tháng năm nào, tại đâu?",
+   "options": {
+    "A": "Ngày 3/2/1929, tại Tân Trào",
+    "B": "Ngày 3/2/1930, tại Pác Bó",
+    "C": "Ngày 02/3/1930, tại Hương Cảng - Trung Quốc",
+    "D": "Ngày 3/2/1930, tại Hương Cảng - Trung Quốc"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Ngày 3/2/1930, tại Hương Cảng - Trung Quốc"
+  },
+  {
+   "number": 42,
+   "chapter": 4,
+   "question": "Điền vào chỗ trống trong câu sau: “Một dân tộc, một Đảng và mỗi con người, ngày hôm qua là vĩ đại, có sức hấp dẫn lớn, không nhất định hôm nay và ngày mai vẫn được mọi người yêu mến và ca ngợi, nếu lòng dạ không trong sáng nữa, nếu ….”",
+   "options": {
+    "A": "Sa vào tham ô, lãng phí",
+    "B": "Thoái hóa biến chất",
+    "C": "Chủ quan, kiêu ngạo",
+    "D": "Sa vào chủ nghĩa cá nhân"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Sa vào chủ nghĩa cá nhân"
+  },
+  {
+   "number": 43,
+   "chapter": 4,
+   "question": "Nhà nước Việt Nam mới – Nhà nước Việt Nam Dân chủ Cộng hòa, theo quan điểm của Hồ Chí Minh là một nhà nước mang bản chất gì ?",
+   "options": {
+    "A": "Giai cấp công nhân",
+    "B": "Giai cấp vô sản",
+    "C": "Giai cấp tư sản",
+    "D": "Giai cấp cầm quyền"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Giai cấp công nhân"
+  },
+  {
+   "number": 44,
+   "chapter": 4,
+   "question": "Điền vào chỗ trống: Trong Nhà nước Việt Nam, bản chất giai cấp công nhân thống nhất với tính …(1)….và tính ….(2)…..",
+   "options": {
+    "A": "(1) đảng; (2) hiện thực",
+    "B": "(1) nhân dân; (2) dân tộc",
+    "C": "(1) giai cấp; (2) dân tộc",
+    "D": "(1) hợp nhất; (2) thống nhất"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "(1) nhân dân; (2) dân tộc"
+  },
+  {
+   "number": 45,
+   "chapter": 4,
+   "question": "Theo tư tưởng Hồ Chí Minh, quyền lực nhà nước là:",
+   "options": {
+    "A": "Chỉ thể hiện quyền lập pháp của nhà nước",
+    "B": "Lớn hơn quyền lực của Đảng",
+    "C": "Thừa ủy quyền của nhân dân",
+    "D": "Quyền lực riêng của cán bộ nhà nước"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Thừa ủy quyền của nhân dân"
+  },
+  {
+   "number": 46,
+   "chapter": 4,
+   "question": "Trong nhà nước dân chủ theo tư tưởng Hồ Chí Minh, nhân dân thực thi quyền lực thông qua mấy hình thức?",
+   "options": {
+    "A": "4",
+    "B": "3",
+    "C": "5",
+    "D": "2"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "2"
+  },
+  {
+   "number": 47,
+   "chapter": 4,
+   "question": "Nhận định nào sau đây là sai ?",
+   "options": {
+    "A": "Hồ Chí Minh ví tầm quan trọng của đoàn kết trong Đảng như “con ngươi” của mắt người",
+    "B": "Hồ Chí Minh quan niệm cán bộ là cái dây chuyền của bộ máy, là mắt khâu trung gian nối liền giữa Đảng, Nhà nước với nhân dân",
+    "C": "Theo tư tưởng Hồ Chí Minh, vai trò lãnh đạo của Đảng là nhân tố quyết định hàng đầu để đưa cách mạng Việt Nam đi đến thắng lợi",
+    "D": "Trong tác phẩm Đường cách mệnh Hồ Chí Minh ví Đảng như người chèo thuyền"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Trong tác phẩm Đường cách mệnh Hồ Chí Minh ví Đảng như người chèo thuyền"
+  },
+  {
+   "number": 48,
+   "chapter": 4,
+   "question": "Nhận định nào sai về bản chất giai cấp công nhân của Đảng Cộng sản Việt Nam?",
+   "options": {
+    "A": "Đảng tuân thủ một cách nghiêm túc, chặt chẽ những nguyên tắc xây dựng Đảng kiểu mới của giai cấp vô sản",
+    "B": "Đảng lấy chủ nghĩa Mác – Lênin làm nền tảng tư tưởng, kim chỉ nam cho đường lối",
+    "C": "Mục tiêu của Đảng là tiến lên chủ nghĩa cộng sản",
+    "D": "Thành phần công nhân chiếm đa số trong đội ngũ của Đảng"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Thành phần công nhân chiếm đa số trong đội ngũ của Đảng"
+  },
+  {
+   "number": 49,
+   "chapter": 4,
+   "question": "Trong các yếu tố hình thành Đảng Cộng sản Việt Nam, đâu là yếu tố sáng tạo của Hồ Chí Minh?",
+   "options": {
+    "A": "Phong trào công nhân",
+    "B": "Chủ nghĩa Mác-Lênin",
+    "C": "Tư tưởng yêu nước truyền thống",
+    "D": "Phong trào yêu nước"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C4_lan1 (câu trùng nguyên văn, đáp án nội dung: Phong trào yêu nước).",
+   "correct_text": "Phong trào yêu nước"
+  },
+  {
+   "number": 50,
+   "chapter": 4,
+   "question": "Cho các thông tin dưới đây: - Do Nguyễn Ái Quốc viết vào năm 1919 - Gồm có 8 điểm - Được viết tại Pháp Hỏi: Đây là tác phẩm nào?",
+   "options": {
+    "A": "Yêu sách của nhân dân An Nam",
+    "B": "Bản án chế độ thực dân Pháp",
+    "C": "Vở kịch “con rồng tre”",
+    "D": "Đường Kách mệnh"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Yêu sách của nhân dân An Nam"
+  },
+  {
+   "number": 51,
+   "chapter": 4,
+   "question": "Nhận định nào đúng, nhận định nào sai? (1) Chỉ những sinh viên đang là đảng viên mới cần học tập và thực hành theo tư tưởng Hồ Chí Minh và thực hiện theo đường lối, chủ trương của Đảng. (2) Sinh viên chưa là đảng viên cần nghiên cứu, học tập thật tốt tư tưởng Hồ Chí Minh, phấn đấu trở thành đảng viên hoặc người tích cực ủng hộ Đảng. (3) Học tập theo tư tưởng, tấm gương đạo đức Hồ Chí Minh, mỗi sinh viên phải là công dân gương mẫu và là sinh viên tốt.",
+   "options": {
+    "A": "(1) sai; (2) sai; (3) đúng",
+    "B": "(1) đúng; (2) đúng; (3) sai",
+    "C": "(1) đúng; (2) sai; (3) đúng",
+    "D": "(1) sai; (2) đúng; (3) đúng"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "(1) sai; (2) đúng; (3) đúng"
+  },
+  {
+   "number": 52,
+   "chapter": 4,
+   "question": "Tổng kết 5 năm thực hiện Nghị quyết 04-NQ/TW, về Tăng cường xây dựng, chỉnh đốn Đảng, trong giai đoạn từ năm 2016-2020, có 25.104 đảng viên suy thoái hoặc có biểu hiện “tự diễn biến”, “tự chuyển hóa” (chiếm 0,5% tổng số đảng viên) bị xử lý kỷ luật, kể cả những đồng chí đảng viên giữ chức vụ cao trong Nhà nước. Các thông tin trên cho thấy Đảng ta đã vận dụng nguyên tắc hoạt động nào của Đảng theo tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Đoàn kết, thống nhất trong Đảng",
+    "B": "Tự phê bình và phê bình",
+    "C": "Kỷ luật nghiêm minh, tự giác",
+    "D": "Đảng phải liên hệ mật thiết với nhân dân"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đã chốt 27/12/2026: đề nhấn \"bị xử lý kỷ luật, kể cả đảng viên giữ chức vụ cao\" — giáo trình tr.121-122 (kỷ luật nghiêm minh, tự giác), tr.128 (xử lý đúng kỷ luật bất kể đảng viên thường hay cán bộ giữ chức vụ); Ban Nội chính Trung ương (noichinh.vn) gắn chính số liệu 25.104 đảng viên 2016-2020 với \"xử lý nghiêm minh... bất kể người đó là ai, không có vùng cấm... thể hiện tính nghiêm minh, kỷ luật, kỷ cương của Đảng\". Số liệu thuộc tổng kết 5 năm Nghị quyết 04-NQ/TW (Hội nghị Trung ương 4 khóa XII, 30/10/2016). Phương án B (tự phê bình và phê bình, giáo trình tr.121: tự kiểm điểm, nhận khuyết điểm, sửa chữa) là bối cảnh chỉnh đốn Đảng nói chung, không phải điều số liệu xử lý kỷ luật cho thấy. Đáp án suy ra, không phải key chính thức của khoa.",
+   "correct_text": "Kỷ luật nghiêm minh, tự giác"
+  },
+  {
+   "number": 53,
+   "chapter": 5,
+   "question": "Trong tư tưởng Hồ Chí Minh, nền tảng của khối đại đoàn kết dân tộc là:",
+   "options": {
+    "A": "Liên minh công – nông – trí thức",
+    "B": "Liên minh công – nông và các lực lượng khác",
+    "C": "Liên minh công – nông và các tầng lớp khác",
+    "D": "Liên minh công – nông"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "Đã chốt 27/12/2026 đối chiếu giáo trình Chương 5: nền tảng của khối đại đoàn kết dân tộc là liên minh công – nông – trí thức — đáp án A.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Liên minh công – nông – trí thức"
+  },
+  {
+   "number": 54,
+   "chapter": 5,
+   "question": "Mặt trận Việt Nam độc lập đồng minh được thành lập vào thời gian nào?",
+   "options": {
+    "A": "19/5/1940",
+    "B": "19/5/1942",
+    "C": "19/5/1945",
+    "D": "19/5/1941"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "19/5/1941"
+  },
+  {
+   "number": 55,
+   "chapter": 5,
+   "question": "Theo Hồ Chí Minh, đại đoàn kết dân tộc có ý nghĩa thế nào trong sự nghiệp cách mạng?",
+   "options": {
+    "A": "Rất quan trọng",
+    "B": "Quan trọng",
+    "C": "Là vấn đề có ý nghĩa sách lược",
+    "D": "Là vấn đề chiến lược"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C5_lan2 (câu trùng, đáp án: Là vấn đề chiến lược).",
+   "correct_text": "Là vấn đề chiến lược"
+  },
+  {
+   "number": 56,
+   "chapter": 5,
+   "question": "Điền vào chỗ trống trong câu sau: “Đại đoàn kết tức là trước hết phải đoàn kết đại đa số nhân dân, mà đại đa số nhân dân ta là công nhân, nông dân và các tầng lớp nhân dân lao động khác. Đó là [….] của đại đoàn kết\".",
+   "options": {
+    "A": "Nền gốc",
+    "B": "Đặc điểm",
+    "C": "Cơ sở",
+    "D": "Mấu chốt"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C5_lan1: văn bản gốc 'Đó là nền gốc của đại đoàn kết'.",
+   "correct_text": "Nền gốc"
+  },
+  {
+   "number": 57,
+   "chapter": 5,
+   "question": "Hồ Chí Minh giương cao ngọn cờ độc lập dân tộc gắn liền với chủ nghĩa xã hội khi thực hiện đoàn kết quốc tế với lực lượng nào?",
+   "options": {
+    "A": "Phong trào cách mạng và công nhân quốc tế",
+    "B": "Phong trào vô sản và nông dân quốc tế",
+    "C": "Phong trào cộng sản và công nhân quốc tế",
+    "D": "Phong trào giải phóng dân tộc ở các nước trên thế giới"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Phong trào cộng sản và công nhân quốc tế"
+  },
+  {
+   "number": 58,
+   "chapter": 5,
+   "question": "Đâu là một trong những nguyên tắc đoàn kết quốc tế theo tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Đoàn kết trên cơ sở độc lập, tự chủ, tự lực, tự cường",
+    "B": "Đoàn kết quốc tế trên cơ sở cùng chung liên minh, chung tổ chức quốc tế",
+    "C": "Đoàn kết trên cơ sở dựa vào sự giúp đỡ của các nước lớn",
+    "D": "Đoàn kết trên cơ sở nhận sự giúp đỡ quốc tế và có nghĩa vụ quốc tế"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Đoàn kết trên cơ sở độc lập, tự chủ, tự lực, tự cường"
+  },
+  {
+   "number": 59,
+   "chapter": 5,
+   "question": "Trong quan hệ quốc tế, Hồ Chí Minh nhấn mạnh: phải có thực lực, thực lực là cái ...., ngoại giao là cái tiếng, .... có to tiếng mới lớn. Từ nào còn thiếu trong đoạn trên?",
+   "options": {
+    "A": "Kèn",
+    "B": "Đàn",
+    "C": "Trống",
+    "D": "Chiêng"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Câu gốc: 'Thực lực là cái chiêng, ngoại giao là cái tiếng. Chiêng có to tiếng mới lớn' (hochiminh.vn).",
+   "correct_text": "Chiêng"
+  },
+  {
+   "number": 60,
+   "chapter": 5,
+   "question": "Điền cụm từ đúng vào chỗ trống để được lời phát biểu của Chủ tịch Hồ Chí Minh: “Mục đích của Đảng Lao Động Việt Nam có thể gồm trong 8 chữ là ....”",
+   "options": {
+    "A": "Đoàn kết toàn quân phụng sự nhân dân",
+    "B": "Đoàn kết toàn dân phụng sự Tổ quốc",
+    "C": "Đoàn kết nông dân phụng sự Tổ quốc",
+    "D": "Đoàn kết toàn đảng phụng sự Tổ quốc"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Đoàn kết toàn dân phụng sự Tổ quốc"
+  },
+  {
+   "number": 61,
+   "chapter": 5,
+   "question": "“Vì lợi ích cách mạng, cần phải có lòng khoan dung độ lượng, trân trọng cái phần thiện dù nhỏ nhất ở mỗi con người mới có thể tập hợp, quy tụ rộng rãi mọi lực lượng”. Quan điểm trên được Hồ Chí Minh đề cập đến khi bàn về vấn đề gì?",
+   "options": {
+    "A": "Cách mạng giải phóng dân tộc",
+    "B": "Dân chủ",
+    "C": "Đại đoàn kết dân tộc",
+    "D": "Dân tộc"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Đại đoàn kết dân tộc"
+  },
+  {
+   "number": 62,
+   "chapter": 5,
+   "question": "Câu nào dưới đây thể hiện đúng tư tưởng Hồ Chí Minh?",
+   "options": {
+    "A": "Để thực hiện được đoàn kết, cần xóa bỏ hết mọi lợi ích cá nhân, cần phải thật thà hợp tác và giúp đỡ lẫn nhau cùng tiến bộ",
+    "B": "Để thực hiện được đoàn kết, cần xóa bỏ hết mọi kiến nghị, cần phải thật thà hợp tác và giúp đỡ lẫn nhau cùng tiến bộ",
+    "C": "Để thực hiện được đoàn kết, cần xóa bỏ hết mọi ý kiến, cần phải thật thà hợp tác và giúp đỡ lẫn nhau cùng tiến bộ",
+    "D": "Để thực hiện được đoàn kết, cần xóa bỏ hết mọi thành kiến, cần phải thật thà hợp tác và giúp đỡ lẫn nhau cùng tiến bộ"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Để thực hiện được đoàn kết, cần xóa bỏ hết mọi thành kiến, cần phải thật thà hợp tác và giúp đỡ lẫn nhau cùng tiến bộ"
+  },
+  {
+   "number": 63,
+   "chapter": 5,
+   "question": "Đối với phong trào cộng sản và công nhân quốc tế, Hồ Chí Minh giương cao ngọn cờ độc lập dân tộc gắn liền với chủ nghĩa xã hội, thực hiện đoàn kết thống nhất trên nền tảng chủ nghĩa Mác – Lênin và:",
+   "options": {
+    "A": "Chủ nghĩa quốc tế, có lý, có tình",
+    "B": "Chủ nghĩa Mác – Lênin, có tình, có nghĩa",
+    "C": "Chủ nghĩa quốc tế vô sản, có tình, có nghĩa",
+    "D": "Chủ nghĩa quốc tế vô sản, có lý, có tình"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C5_lan2 (câu trùng, đáp án nội dung trùng phương án D).",
+   "correct_text": "Chủ nghĩa quốc tế vô sản, có lý, có tình"
+  },
+  {
+   "number": 64,
+   "chapter": 5,
+   "question": "Câu nói sau của Chủ tịch Hồ Chí Minh đề cập đến khía cạnh nào của đoàn kết quốc tế? “Các đảng dù lớn dù nhỏ đều độc lập và bình đẳng, đồng thời đoàn kết nhất trí giúp đỡ lẫn nhau”",
+   "options": {
+    "A": "Vai trò của đoàn kết quốc tế",
+    "B": "Nguyên tắc đoàn kết quốc tế",
+    "C": "Hình thức đoàn kết quốc tế",
+    "D": "Lực lượng đoàn kết quốc tế"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Nguyên tắc đoàn kết quốc tế"
+  },
+  {
+   "number": 65,
+   "chapter": 5,
+   "question": "Trên cơ sở vận dụng tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam đã đưa ra quan điểm sau tại đại hội mấy? “Đại đoàn kết dân tộc là đường lối chiến lược của cách mạng Việt Nam, là động lực và nguồn lực to lớn trong xây dựng và bảo vệ Tổ quốc”",
+   "options": {
+    "A": "Đại hội VIII của Đảng",
+    "B": "Đại hội IX của Đảng",
+    "C": "Đại hội XII của Đảng",
+    "D": "Đại hội X của Đảng"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "Đã chốt 27/12/2026 đối chiếu giáo trình tr.181: nguyên văn quan điểm của Đại hội XII — đáp án C.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, tr.181: nguyên văn quan điểm của Đại hội XII. Đã sửa 27/12/2026 (đáp án cũ D — Đại hội X — sai).",
+   "correct_text": "Đại hội XII của Đảng"
+  },
+  {
+   "number": 66,
+   "chapter": 5,
+   "question": "Vận dụng tư tưởng Hồ Chí Minh về đoàn kết quốc tế, Đảng Cộng sản Việt Nam đã đưa ra quan điểm sau ở kỳ đại hội nào? “Quan hệ đối ngoại, hội nhập quốc tế ngày càng sâu rộng, có hiệu quả. Vị thế, uy tín quốc tế của nước ta tiếp tục được nâng cao”",
+   "options": {
+    "A": "Đại hội đại biểu toàn quốc lần thứ VII của Đảng",
+    "B": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng",
+    "C": "Đại hội đại biểu toàn quốc lần thứ XI của Đảng",
+    "D": "Đại hội đại biểu toàn quốc lần thứ XII của Đảng"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Đại hội đại biểu toàn quốc lần thứ XII của Đảng"
+  },
+  {
+   "number": 67,
+   "chapter": 6,
+   "question": "Theo Hồ Chí Minh, văn hóa phải làm nhiệm vụ gì?",
+   "options": {
+    "A": "Soi đường cho công nông đi",
+    "B": "Chỉ đường cho quốc dân đi",
+    "C": "Dọn đường cho quốc dân đi",
+    "D": "Soi đường cho quốc dân đi"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 6; đối chiếu ghi chú TTHCM_On_tap_C6 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Soi đường cho quốc dân đi"
+  },
+  {
+   "number": 68,
+   "chapter": 6,
+   "question": "Theo tư tưởng Hồ Chí Minh, nền văn hóa mới của Việt Nam trong thời kỳ kháng chiến chống thực dân Pháp mang những tính chất gì?",
+   "options": {
+    "A": "Dân tộc, khoa học, đại chúng",
+    "B": "Dân tộc, kỹ thuật, đại chúng",
+    "C": "Dân tộc, khoa học, kỹ thuật",
+    "D": "Giai cấp, khoa học, đại chúng"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 6; đối chiếu ghi chú TTHCM_On_tap_C6 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Dân tộc, khoa học, đại chúng"
+  },
+  {
+   "number": 69,
+   "chapter": 6,
+   "question": "Điền cụm từ còn thiếu vào chỗ trống: Theo Hồ Chí Minh, “Một dân tộc biết cần, kiệm, biết liêm là một dân tộc giàu về vật chất, mạnh về tinh thần; là một dân tộc….”",
+   "options": {
+    "A": "Văn hóa cao",
+    "B": "Có truyền thống tốt đẹp",
+    "C": "Có văn hiến lâu đời",
+    "D": "Văn minh tiến bộ"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Câu gốc: '…là một dân tộc văn minh tiến bộ' (hochiminh.vn).",
+   "correct_text": "Văn minh tiến bộ"
+  },
+  {
+   "number": 70,
+   "chapter": 6,
+   "question": "Theo tư tưởng Hồ Chí Minh, văn hóa phải đấu tranh chống lại chủ nghĩa duy tâm, thần bí, mê tín dị đoan, phải biết gạn đục, khơi trong. Quan điểm này đang đề cập đến tính chất nào của văn hóa mới?",
+   "options": {
+    "A": "Tính dân tộc",
+    "B": "Tính đại chúng",
+    "C": "Tính nhân văn",
+    "D": "Tính khoa học"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 6; đối chiếu ghi chú TTHCM_On_tap_C6 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Tính khoa học"
+  },
+  {
+   "number": 71,
+   "chapter": 6,
+   "question": "Tác phẩm Đời sống mới do Hồ Chí Minh viết khi nào?",
+   "options": {
+    "A": "10/1965",
+    "B": "3/1947",
+    "C": "5/1954",
+    "D": "8/1945"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C6_lan2 (Đời sống mới 3-1947).",
+   "correct_text": "3/1947"
+  },
+  {
+   "number": 72,
+   "chapter": 6,
+   "question": "Đề cập tới những phẩm chất đạo đức mà sinh viên cần phải rèn luyện để đạt được, Hồ Chí Minh đã khái quát trong “sáu cái yêu”. Sáu cái yêu đó bao gồm những nội dung gì?",
+   "options": {
+    "A": "Yêu Tổ quốc, yêu nhân dân, yêu chủ nghĩa xã hội, yêu lao động, yêu khoa học và kỉ luật",
+    "B": "Yêu Tổ quốc, yêu đồng bào, yêu chủ nghĩa xã hội, yêu tri thức, yêu khoa học và kỉ luật",
+    "C": "Yêu Tổ quốc, yêu nhân dân, yêu chủ nghĩa xã hội, yêu lao động, yêu khoa học và kĩ thuật",
+    "D": "Yêu Tổ quốc, yêu nhân dân, yêu chế độ mới, yêu lao động, yêu khoa học và kỹ thuật"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Bài nói tại Đại hội sinh viên Việt Nam lần thứ hai 7/5/1958: sáu cái yêu, cuối là yêu khoa học và kỷ luật.",
+   "correct_text": "Yêu Tổ quốc, yêu nhân dân, yêu chủ nghĩa xã hội, yêu lao động, yêu khoa học và kỉ luật"
+  },
+  {
+   "number": 73,
+   "chapter": 6,
+   "question": "Hồ Chí Minh có lần chỉ rõ: “Nói chung thì các dân tộc phương Đông đều giàu tình cảm và đối với họ một ….. còn có giá trị hơn một trăm bài diễn văn tuyên truyền”. Cụm từ còn thiếu là?",
+   "options": {
+    "A": "Quyển sách",
+    "B": "Tác phẩm lí luận",
+    "C": "Câu chuyện ngụ ngôn",
+    "D": "Tấm gương sống"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 6; đối chiếu ghi chú TTHCM_On_tap_C6 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Tấm gương sống"
+  },
+  {
+   "number": 74,
+   "chapter": 6,
+   "question": "Trong tư tưởng đạo đức Hồ Chí Minh, đức và tài, hồng và chuyên, phẩm chất và năng lực thống nhất làm một. Đó là đạo đức trong hành động, lấy:",
+   "options": {
+    "A": "Trình độ chuyên môn nghiệp vụ làm thước đo",
+    "B": "Hiệu quả thực tế làm thước đo",
+    "C": "Số lượng công việc làm thước đo",
+    "D": "Tốc độ công việc làm thước đo"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C6_lan2 (câu trùng, đáp án: Hiệu quả thực tế làm thước đo).",
+   "correct_text": "Hiệu quả thực tế làm thước đo"
+  },
+  {
+   "number": 75,
+   "chapter": 6,
+   "question": "Theo Hồ Chí Minh, người cách mạng muốn hoàn thành được nhiệm vụ phải:",
+   "options": {
+    "A": "Có tâm và đức",
+    "B": "Có tài và chuyên",
+    "C": "Có đức và tài",
+    "D": "Có đức và tâm"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 6; đối chiếu ghi chú TTHCM_On_tap_C6 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Có đức và tài"
+  },
+  {
+   "number": 76,
+   "chapter": 6,
+   "question": "Theo Hồ Chí Minh, con người là một chỉnh thể, thống nhất ở những khía cạnh nào?",
+   "options": {
+    "A": "Phần sắc và danh",
+    "B": "Tâm lực, trí lực, thể lực",
+    "C": "Đạo đức và tài năng",
+    "D": "Phần xác và phần hồn"
+   },
+   "correct": "B",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 6; đối chiếu ghi chú TTHCM_On_tap_C6 và gói ôn TTHCM_On_thi_cuoi_ki.md. Đã sửa 27/12/2026 đối chiếu giáo trình: con người là chỉnh thể thống nhất tâm lực, trí lực, thể lực, không phải phần xác/phần hồn.",
+   "correct_text": "Tâm lực, trí lực, thể lực"
+  },
+  {
+   "number": 77,
+   "chapter": 6,
+   "question": "Hãy lựa chọn câu trả lời đúng nhất theo tư tưởng Hồ Chí Minh:",
+   "options": {
+    "A": "Vì lợi ích mười năm, trồng cây; vì lợi ích trăm năm, trồng người",
+    "B": "Vì lợi ích mười năm trồng cây, vì lợi ích trăm năm trồng người",
+    "C": "Vì lợi ích mười năm trồng người, vì lợi ích trăm năm trồng cây",
+    "D": "Vì lợi ích mười năm thì phải trồng cây; vì lợi ích trăm năm thì phải trồng người"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C6_lan1: câu gốc có cụm 'thì phải trồng cây… thì phải trồng người'.",
+   "correct_text": "Vì lợi ích mười năm thì phải trồng cây; vì lợi ích trăm năm thì phải trồng người"
+  },
+  {
+   "number": 78,
+   "chapter": 6,
+   "question": "\"Một năm khởi đầu từ mùa xuân. Một đời khởi đầu từ tuổi trẻ. Tuổi trẻ là mùa xuân của xã hội\". Đoạn trích trên trong bài viết nào của Bác Hồ?",
+   "options": {
+    "A": "“Thư gửi thanh niên và nhi đồng toàn quốc nhân dịp Tết sắp đến” (1946)",
+    "B": "“Thư chúc Tết” (1946)",
+    "C": "“Thư gửi học sinh nhân ngày khai trường” (1945)",
+    "D": "“Lời kêu gọi đầu năm học mới” (1947)"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Đối chiếu ghi chú TTHCM_On_tap_C6_lan2 (câu trùng nguyên văn).",
+   "correct_text": "“Thư gửi thanh niên và nhi đồng toàn quốc nhân dịp Tết sắp đến” (1946)"
+  },
+  {
+   "number": 79,
+   "chapter": 6,
+   "question": "Vận dụng tư tưởng Hồ Chí Minh trong bối cảnh đất nước đổi mới, năm 2016 Bộ Chính trị khóa XII đã ban hành Chỉ thị số 05-CT/TW. Tên của chỉ thị này là gì?",
+   "options": {
+    "A": "“Học tập và vận dụng tư tưởng, đạo đức, phương pháp Hồ Chí Minh”",
+    "B": "“Học tập và làm theo tư tưởng, đạo đức Hồ Chí Minh”",
+    "C": "“Đẩy mạnh học tập và thực hành tư tưởng, đạo đức, phong cách Hồ Chí Minh”",
+    "D": "“Đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh”"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 6; đối chiếu ghi chú TTHCM_On_tap_C6 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "“Đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh”"
+  },
+  {
+   "number": 80,
+   "chapter": 6,
+   "question": "Một sinh viên cho rằng: “Trong bối cảnh thị trường lao động cạnh tranh khốc liệt hiện nay, sinh viên nên tập trung phát triển tài năng và năng lực chuyên môn hơn là tu dưỡng đạo đức, bởi nhà tuyển dụng dễ nhận thấy năng lực chuyên môn qua bằng cấp và kết quả công việc hơn là những phẩm chất đạo đức”. Vận dụng tư tưởng Hồ Chí Minh về xây dựng con người, nhận định nào sau đây là phù hợp nhất?",
+   "options": {
+    "A": "Đồng tình với quan điểm trên, vì năng lực chuyên môn quyết định khả năng tìm kiếm việc làm, còn đạo đức chủ yếu được hình thành trong quá trình làm việc",
+    "B": "Đồng tình một phần với quan điểm trên, vì trong giai đoạn học đại học, sinh viên cần ưu tiên phát triển tài năng, rồi từ từ rèn luyện đạo đức",
+    "C": "Không đồng tình với quan điểm trên, vì theo tư tưởng Hồ Chí Minh, đạo đức là gốc nên rèn luyện đạo đức là đủ",
+    "D": "Không đồng tình với quan điểm trên, vì con người toàn diện đòi hỏi phải vừa có phẩm chất đạo đức vừa có tài năng; tài năng phải gắn với đạo đức để phục vụ công việc và lợi ích của cộng đồng"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 6; đối chiếu ghi chú TTHCM_On_tap_C6 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "Không đồng tình với quan điểm trên, vì con người toàn diện đòi hỏi phải vừa có phẩm chất đạo đức vừa có tài năng; tài năng phải gắn với đạo đức để phục vụ công việc và lợi ích của cộng đồng"
+  },
+  {
+   "number": 81,
+   "chapter": 1,
+   "question": "Cho đoạn ngữ liệu sau Hồ Chí Minh chỉ rõ, con người sẽ mắc phải căn bệnh “lý luận suông” nếu không áp dụng vào thực tế, “dù xem được hàng ngàn hàng vạn quyển lý luận, nếu không biết đem ra thực hành, thì khác nào một cái hòm đựng sách. Xem nhiều sách để mà lòe, để làm ra ta đây, thế không phải là biết lý luận… Phải ra sức thực hành mới thành người biết lý luận… Phải đem lý luận áp dụng vào công việc thực tế… Lý luận phải đem ra thực hành. Thực hành phải nhằm theo lý luận. Lý luận cũng như cái tên (hoặc viên đạn). Thực hành cũng như cái đích để bắn. Có tên mà không bắn, hoặc bắn lung tung cũng như không có tên”. Dưới đây là các nhận định: Nhận định 1: Đoạn ngữ liệu trên thể hiện nguyên tắc “thống nhất tính đảng và tính khoa học” trong nghiên cứu tư tưởng Hồ Chí Minh. Nhận định 2: Đoạn ngữ liệu trên thể hiện quan điểm “lịch sử-cụ thể” trong nghiên cứu tư tưởng Hồ Chí Minh. Nhận định 3: Nội dung của đoạn ngữ liệu trên đã đề cập đến các đối tượng nghiên cứu Tư tưởng Hồ Chí Minh. Nhận định 4: Đoạn ngữ liệu trên thể hiện “cơ sở và quá trình hình thành” tư tưởng Hồ Chí Minh Có bao nhiêu nhận định sai ?",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "Đã chốt 27/12/2026 đối chiếu giáo trình Chương 1: đoạn ngữ liệu thể hiện thống nhất lý luận–thực tiễn, cả 4 nhận định đều sai — đáp án D.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 1; đối chiếu ghi chú TTHCM_On_tap_C1 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "4"
+  },
+  {
+   "number": 82,
+   "chapter": 3,
+   "question": "Cho đoạn ngữ liệu sau Tư duy, nhận thức mới về mô hình xã hội xã hội chủ nghĩa ở Việt Nam của Đảng tiếp tục được phát triển, thể hiện rõ nét trong Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) được thông qua tại Đại hội XI (năm 2011). Với Cương lĩnh năm 2011, Đảng có bước phát triển nhận thức về các đặc trưng để phù hợp với thuộc tính, bản chất CNXH Việt Nam. Cương lĩnh năm 2011 xác định 8 đặc trưng của xã hội xã hội chủ nghĩa: “Xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng là một xã hội: Dân giàu, nước mạnh, dân chủ, công bằng, văn minh; do nhân dân làm chủ; có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ phù hợp; có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện; các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển; có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo; có quan hệ hữu nghị và hợp tác với các nước trên thế giới”. Dưới đây là các nhận định: Nhận định 1: “Xã hội xã hội chủ nghĩa là xã hội do nhân dân làm chủ” là một trong những đặc trưng cơ bản của xã hội xã hội chủ nghĩa. Nhận định 2: Trong xã hội xã hội chủ nghĩa, địa vị cao nhất là nhân dân Nhận định 3: Theo Hồ Chí Minh, chủ nghĩa xã hội là nền kinh tế dựa trên lực lượng sản xuất hiện đại và chế độ sở hữu tư liệu sản xuất tiến bộ Nhận định 4: Đặc trưng bao trùm, tổng quát thể hiện mục tiêu chung của công cuộc xây dựng CNXH ở Việt Nam hiện nay là: Dân giàu, nước mạnh, dân chủ, công bằng, văn minh Có bao nhiêu nhận định đúng ?",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "Đã chốt 27/12/2026 đối chiếu Cương lĩnh 2011 và giáo trình Chương 3: cả 4 nhận định đều đúng — đáp án D.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 3; đối chiếu ghi chú TTHCM_On_tap_C3 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "4"
+  },
+  {
+   "number": 83,
+   "chapter": 5,
+   "question": "Cho đoạn ngữ liệu sau Để tiếp tục kế thừa và phát huy sức mạnh đại đoàn kết toàn dân tộc, trong các ngày 16, 17, 18-10-2024, với tinh thần “Đoàn kết - Dân chủ - Đổi mới - Sáng tạo - Phát triển”, Đại hội đại biểu toàn quốc Mặt trận Tổ quốc Việt Nam lần thứ X, nhiệm kỳ 2024 - 2029 đã hoàn thành nội dung đề ra và thành công tốt đẹp. Đại hội là biểu tượng sinh động, đẹp đẽ nhất, thể hiện sức mạnh của khối đại đoàn kết toàn dân tộc, một truyền thống cực kỳ quý báu của dân tộc ta, được bao thế hệ cha ông dày công xây dựng, vun đắp bằng mồ hôi, xương máu, bằng sự nhọc nhằn hy sinh, bằng ý chí, niềm tin, khát vọng của dân tộc Việt Nam yêu chuộng hòa bình; máu xương của những người con đất Việt đã hòa vào lòng đất mẹ thành những viên gạch bằng vàng xây dựng nên thành đồng Tổ quốc Việt Nam. Bởi vậy, không thế lực thù địch nào có thể chia rẽ được khối đại đoàn kết của chúng ta. Đại hội cũng tiếp thu và quyết tâm triển khai gợi mở của đồng chí Tổng Bí thư Tô Lâm để phát huy mạnh mẽ hơn nữa tinh thần đại đoàn kết toàn dân tộc.” Dưới đây là các nhận định: Nhận định 1: Chủ thể của khối đại đoàn kết toàn dân tộc, theo Hồ Chí Minh, bao gồm toàn thể nhân dân, tất cả những người Việt Nam yêu nước ở các giai cấp, các tầng lớp trong xã hội, các ngành, các giới, các lứa tuổi, các dân tộc, đồng bào các tôn giáo, các đảng phái Nhận định 2: Theo Hồ Chí Minh, phương thức xây dựng khôi đại đoàn kết dân tộc là làm tốt công tác vận động quần chúng (dân vận) Nhận định 3: Đoạn ngữ liệu trên cho thấy giải pháp của Đảng và Nhà nước nhằm phát huy sức mạnh đại đoàn kết toàn dân tộc trong thời gian tới Nhận định 4: Đoạn ngữ liệu trên cho thấy nội hàm của Khái niệm tư tưởng Hồ Chí Minh thông qua Đại hội đại biểu toàn quốc lần thứ X, nhiệm kỳ 2024-2029. Có bao nhiêu nhận định đúng ?",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "Đã chốt 27/12/2026 đối chiếu giáo trình Chương 5: nhận định 1, 2, 3 đúng, nhận định 4 sai — đáp án C.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "3"
+  },
+  {
+   "number": 84,
+   "chapter": 6,
+   "question": "Cho đoạn ngữ liệu sau Để phát triển đất nước phồn vinh, hạnh phúc, phải khơi dậy tối đa nguồn lực con người, coi con người là trung tâm, vừa là mục tiêu, vừa là động lực của sự phát triển, là chủ thể của công cuộc đổi mới, xây dựng và bảo vệ Tổ quốc. Do đó, cần phải khơi dậy các nguồn lực, tiềm năng sáng tạo, quyền làm chủ của nhân dân và phát huy tối đa dân chủ xã hội chủ nghĩa. Theo đó, một mặt, phải đổi mới mạnh mẽ giáo dục và đào tạo, khoa học và công nghệ, để thực sự trở thành động lực then chốt thúc đẩy phát triển kinh tế - xã hội. Mặt khác, phải đẩy mạnh công tác tư tưởng, vừa kịp thời, chính xác, định hướng dư luận xã hội, vừa mang tính thuyết phục cao, giải đáp kịp thời, sáng tỏ và khoa học những vấn đề thực tiễn đặt ra, đáp ứng yêu cầu phát triển đất nước. Dưới đây là các nhận định: Nhận định 1: Hồ Chí Minh quan tâm xây dựng con người toàn diện vừa “hồng” vừa “chuyên” Nhận định 2: Theo Hồ Chí Minh, giáo dục là 1 trong những phương pháp xây dựng con người Nhận định 3: Đoạn dữ liệu trên cho thấy để xây dựng con người mới của đất nước thì cần khơi dậy tối đa nguồn lực con người Việt Nam Nhận định 4: Hồ Chí Minh thường nói đến “tu thân, chính tâm” thì mới có thể “trị quốc, bình thiên hạ” Có bao nhiêu nhận định sai ?",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "correct": "D",
+   "confidence": "uncertain",
+   "uncertain_reason": "ĐỀ LỖI: cả 4 nhận định đều đúng nên số nhận định sai = 0, nhưng phương án chỉ có 1-4. Nhận định 1 và 4 nguyên văn giáo trình tr.225 (\"xây dựng con người toàn diện vừa hồng vừa chuyên\"; \"Hồ Chí Minh thường nói đến tu thân, chính tâm thì mới có thể trị quốc, bình thiên hạ\", cũng xem tr.218), nhận định 2 ở tr.226 (biện pháp giáo dục có vị trí quan trọng trong xây dựng con người), nhận định 3 đúng theo đoạn ngữ liệu. Đề minh họa thường kỳ câu 39a-d cùng ngữ liệu: cả 4 ý đều Đúng. Vì vậy nhiều khả năng chữ \"sai\" trong câu hỏi là lỗi thay cho \"đúng\" và key dự kiến là D (4) — đã đổi lựa chọn A->D ngày 27/12/2026. Không chắc tuyệt đối: nếu key của khoa giữ nguyên chữ \"sai\" thì không phương án nào đúng về nội dung. Nếu thi dạng đúng/sai từng ý như đề minh họa thì cả 4 ý chọn Đúng.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, tr.218, 225-226; đề minh họa thường kỳ câu 39a-d (cả 4 nhận định Đúng). Đáp án suy ra, không phải key chính thức của khoa.",
+   "correct_text": "4"
+  },
+  {
+   "number": 85,
+   "chapter": 4,
+   "question": "Cho đoạn ngữ liệu sau Theo Chủ tịch Hồ Chí Minh, trong nhà nước pháp quyền xã hội chủ nghĩa, nhân dân là chủ thể quyền lực nhà nước; nhà nước chỉ là tổ chức do dân lập ra để thực hiện quyền lực nhân dân, rằng: “Nước ta là nước dân chủ, địa vị cao nhất là dân, vì dân là chủ. Trong bộ máy cách mạng, từ người quét nhà, nấu ăn cho đến Chủ tịch một nước đều là phân công làm đầy tớ cho dân”. Người có sự thấu hiểu về cách thức tổ chức quyền lực nhà nước. Trong quá trình xác lập hình thức chính thể cộng hòa dân chủ nhân dân ở Việt Nam, Người chủ trương thống nhất quyền lực và có sự phân công rõ ràng giữa các cơ quan trong thực hiện quyền lực nhà nước. Đây chính là sự phát triển phù hợp thực tiễn đất nước từ tư tưởng nguồn gốc quyền lực nhà nước từ nhân dân. Xét về bản chất, sự thống nhất trong lợi ích của nhân dân là tiền đề của sự thống nhất quyền lực nhân dân và quyền lực nhà nước, đây cũng là điểm độc đáo chỉ có trong nhà nước pháp quyền xã hội chủ nghĩa. Tư tưởng thống nhất quyền lực nhà nước của Chủ tịch Hồ Chí Minh được thể hiện rõ qua cách thức cơ cấu quyền lực nhà nước trong hai bản Hiến pháp năm 1946 và 1959. Dưới đây là các nhận định: Nhận định 1: Chủ tịch Hồ Chí Minh đã cho thấy tầm quan trọng của Hiến pháp và pháp luật trong đời sống chính trị - xã hội Nhận định 2: Theo Hồ Chí Minh, nhà nước pháp quyền phải quản lý xã hội bằng pháp luật Nhận định 3: Theo Hồ Chí Minh, nhà nước pháp quyền phải là một nhà nước hợp hiến, hợp pháp Nhận định 4: Đoạn ngữ liệu trên thể hiện nhà nước pháp quyền phải bảo đảm mọi quyền lực thuộc về nhân dân, quyền lực nhà nước là thống nhất, có sự phân công giữa các cơ quan trong thực hiện nhiệm vụ Có bao nhiêu nhận định đúng ?",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "correct": "D",
+   "confidence": "sure",
+   "uncertain_reason": "Đã chốt 27/12/2026 đối chiếu giáo trình Chương 4: cả 4 nhận định về Nhà nước pháp quyền đều đúng — đáp án D.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 4; đối chiếu ghi chú TTHCM_On_tap_C4 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "4"
+  },
+  {
+   "number": 86,
+   "chapter": 6,
+   "question": "Cho đoạn ngữ liệu sau Văn hóa có sứ mệnh làm cho thế giới hiểu đúng về đất nước, con người và sự nghiệp cách mạng của Việt Nam. Chủ tịch Hồ Chí Minh sớm nhận thức sâu sắc vai trò của văn hóa trong việc giới thiệu đất nước, con người, sự chính nghĩa của dân tộc Việt Nam với thế giới. Trong Thư gửi Hội nghị Văn hóa toàn quốc lần thứ hai (năm 1948), Người chỉ rõ: “Nhiệm vụ của văn hoá chẳng những để cổ động tinh thần và lực lượng kháng chiến kiến quốc của quốc dân, mà cũng phải nêu rõ những thành tích kháng chiến kiến quốc vĩ đại của ta cho thế giới”. Từ đó có thể thấy, văn hóa không chỉ đáp ứng nhu cầu tinh thần của xã hội mà còn thực hiện chức năng giới thiệu, truyền bá những giá trị và thành quả của dân tộc ra bên ngoài, góp phần tạo dựng sự hiểu biết và đồng tình của bạn bè quốc tế đối với Việt Nam. Quan niệm này được đặt trong mối quan hệ thống nhất giữa văn hóa với các lĩnh vực của đời sống xã hội. Trong Thư gửi các họa sĩ nhân dịp Triển lãm hội họa (năm 1951), Người khẳng định: “Văn hóa, nghệ thuật cũng như mọi hoạt động khác, không thể đứng ngoài, mà phải ở trong kinh tế và chính trị”. Như vậy, theo Chủ tịch Hồ Chí Minh, phát huy giá trị văn hóa phải gắn với nhiệm vụ cách mạng và lợi ích dân tộc, qua đó làm cho thế giới hiểu rõ hơn về đất nước Việt Nam giàu truyền thống, yêu chuộng hòa bình, có chính nghĩa và khát vọng độc lập, tự do. Đây là cơ sở quan trọng để nhận thức văn hóa như một phương thức đối ngoại giàu sức thuyết phục, góp phần xây dựng lòng tin, tăng cường sự đồng cảm và nâng cao uy tín của Việt Nam trong quan hệ quốc tế. Dưới đây là các nhận định: Nhận định 1: Theo Hồ Chí Minh, có 4 cách tiếp cận văn hoá Nhận định 2: Đoạn ngữ liệu trên cho thấy quan điểm của Hồ Chí Minh về quan hệ giữa văn hoá với chính trị và văn hoá với kinh tế. Nhận định 3: Đoạn ngữ liệu trên cho thấy quan điểm của Hồ Chí Minh về văn hoá, thương yêu con người, sống có tình có nghĩa. Nhận định 4: Di sản Hồ Chí Minh chứa đựng những chỉ dẫn sâu sắc về phát huy văn hóa trong hoạt động đối ngoại, được hình thành trên cơ sở kế thừa truyền thống dân tộc, tiếp thu tinh hoa văn hóa nhân loại và vận dụng sáng tạo chủ nghĩa Mác - Lênin. Có bao nhiêu nhận định đúng ?",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "correct": "C",
+   "confidence": "sure",
+   "uncertain_reason": "Đã chốt 27/12/2026 đối chiếu giáo trình Chương 6: nhận định 1, 2, 4 đúng, nhận định 3 sai — đáp án C.",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 6; đối chiếu ghi chú TTHCM_On_tap_C6 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "3"
+  },
+  {
+   "number": 87,
+   "chapter": 5,
+   "question": "Cho đoạn ngữ liệu sau Trong bối cảnh thời đại ngày nay, dân tộc, tôn giáo vẫn luôn là vấn đề nhạy cảm, phức tạp ở Việt Nam bởi nó liên quan đến tính liên tộc người và liên vùng xét ở bình diện trong nước cũng như tính liên biên giới và xuyên quốc gia xét ở bình diện quốc tế. Do những yếu tố lịch sử, Việt Nam là quốc gia đa dân tộc, đa tôn giáo với 54 dân tộc anh em sinh sống xen kẽ trên nhiều địa bàn trong cả nước và 16 tôn giáo, 41 tổ chức tôn giáo đã được Nhà nước công nhận tư cách pháp nhân, số lượng tín đồ khoảng hơn 26,5 triệu (chiếm khoảng 27% dân số). Các dân tộc, tôn giáo ở Việt Nam luôn kề vai sát cánh, đoàn kết, hỗ trợ nhau cùng phát triển, đóng góp vai trò quan trọng trong tiến trình lịch sử cách mạng. Tuy nhiên, xuất phát từ mối quan hệ gắn kết dân tộc - tôn giáo ở Việt Nam và những tác động sâu sắc của mối quan hệ này đến vấn đề chính trị, kinh tế, văn hóa, xã hội, an ninh của các tộc người cũng như của quốc gia - dân tộc, những thập niên gần đây, các thế lực thù địch thường xuyên lợi dụng vấn đề dân tộc, tôn giáo để kích động chống phá Đảng và Nhà nước Việt Nam, nhằm “chuyển hóa nội bộ”, gây mất ổn định an ninh - chính trị, phá hoại chế độ xã hội chủ nghĩa ở nước ta. Dưới đây là các nhận định: Nhận định 1: Theo Hồ Chí Minh, để có thể mở rộng khối đại đoàn kết toàn dân tộc thì cần phải củng cố vững chắc khối liên minh công - nông - trí. Nhận định 2: Việt Nam có 54 dân tộc và 16 tôn giáo, tuy nhiên các tổ chức tôn giáo đều chưa được Nhà nước công nhận tư cách pháp nhân. Nhận định 3: Theo ngữ liệu, sự đoàn kết giữa các dân tộc và tôn giáo ở Việt Nam chủ yếu xuất phát từ những điểm tương đồng về tín ngưỡng, phong tục và tập quán sinh hoạt. Nhận định 4: Việc lợi dụng vấn đề dân tộc, tôn giáo của các thế lực thù địch chủ yếu nhằm tác động đến quan hệ đối ngoại và vị thế quốc tế của Việt Nam, không trực tiếp hướng đến tình hình an ninh, chính trị trong nước. Có bao nhiêu nhận định đúng ?",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "correct": "A",
+   "confidence": "sure",
+   "uncertain_reason": "",
+   "source": "Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) 2026, Chương 5; đối chiếu ghi chú TTHCM_On_tap_C5 và gói ôn TTHCM_On_thi_cuoi_ki.md.",
+   "correct_text": "1"
+  }
+ ]
+}
