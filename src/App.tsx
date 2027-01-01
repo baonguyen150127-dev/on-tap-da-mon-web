@@ -109,6 +109,7 @@ export function App() {
   // LSĐ/KTCT trống, nạp câu hỏi là học được.
   const [subjectId, setSubjectId] = useState("tthcm");
   const [view, setView] = useState<"home" | "app">("home");
+  const [homeSearch, setHomeSearch] = useState("");
   const [genericTab, setGenericTab] = useState<GenericTab>("study");
   const [genericChapter, setGenericChapter] = useState(0);
   const [genericKey, setGenericKey] = useState(0);
@@ -586,7 +587,16 @@ export function App() {
     ),
   }));
   const subjectPicker = (
-    <div className="mx-auto w-full max-w-2xl px-4 pt-4">
+    <div className="sticky top-0 z-20 border-b border-[var(--border)] bg-[var(--surface)]/95 shadow-sm backdrop-blur">
+     <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3">
+      <button
+        type="button"
+        onClick={() => setView("home")}
+        className="font-display text-lg font-extrabold text-[var(--accent)]"
+        aria-label="Về trang danh sách bài tập"
+      >
+        Ôn trắc nghiệm
+      </button>
       <div
         className="flex flex-wrap gap-1.5"
         role="group"
@@ -626,7 +636,7 @@ export function App() {
       </div>
       {showAddSubject && (
         <form
-          className="mt-3 space-y-2 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--surface)] p-4"
+          className="mt-3 w-full max-w-md space-y-2 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--surface)] p-4"
           onSubmit={(e) => {
             e.preventDefault();
             if (newSubjectName.trim() && newSubjectShort.trim()) {
@@ -677,6 +687,7 @@ export function App() {
           ← Danh sách bài tập {currentSubject.shortName}
         </button>
       )}
+     </div>
     </div>
   );
 
@@ -744,12 +755,14 @@ export function App() {
       {view === "home" && (
         <main
           key={`home-${subjectId}`}
-          className="mx-auto w-full max-w-2xl px-4 pb-10"
+          className="mx-auto w-full max-w-6xl px-4 pb-12"
         >
-          <SubjectHeader subject={currentSubject} />
+          <SubjectHeader subject={currentSubject} search={homeSearch} onSearch={setHomeSearch} />
           {subjectId === "tthcm" ? (
             <>
               <ChapterCards
+                subjectName={currentSubject.name}
+                search={homeSearch}
                 chapters={tthcmChapters}
                 onStudy={(ch) => {
                   setChapter(ch);
@@ -759,26 +772,28 @@ export function App() {
                 onExam={(ch) => enterExam("deck", ch)}
               />
               <SetCards
+                subjectName={currentSubject.name}
+                search={homeSearch}
                 sets={[
                   {
                     label: "524 thẻ chương 1–6",
                     count: overall.total,
-                    hint: "Flashcard Moodle + Drive cô cho + đề minh họa, chấm đúng/sai ngay",
+                    hint: "Flashcard Moodle + Drive cô cho + đề minh họa, chấm đúng/sai ngay", minutes: 60,
                   },
                   {
                     label: "Bộ 87 câu tài liệu khoa",
                     count: facultyQuery.data?.meta.total ?? 87,
-                    hint: "Ôn thi kiểu Moodle, đáp án suy từ giáo trình",
+                    hint: "Ôn thi kiểu Moodle, đáp án suy từ giáo trình", minutes: 60,
                   },
                   {
                     label: "Đề thi UTEx 27/12",
                     count: exam40Query.data?.meta.total ?? 40,
-                    hint: "40 câu nguyên thứ tự bài thi thật, 50 phút",
+                    hint: "40 câu nguyên thứ tự bài thi thật", minutes: 50,
                   },
                   {
                     label: "Đề chế mới 31/12",
                     count: deche40Query.data?.meta.total ?? 40,
-                    hint: "40 câu chương 1–6 kèm giải thích, 50 phút",
+                    hint: "40 câu chương 1–6 kèm giải thích", minutes: 50,
                   },
                 ]}
                 onOpen={(label) => {
@@ -830,11 +845,15 @@ export function App() {
           ) : (
             <>
               <ChapterCards
+                subjectName={currentSubject.name}
+                search={homeSearch}
                 chapters={subjectDeckQuery.data?.chapters ?? []}
                 onStudy={(ch) => enterGeneric("study", ch)}
                 onExam={(ch) => enterGeneric("quiz", ch)}
               />
               <SetCards
+                subjectName={currentSubject.name}
+                search={homeSearch}
                 sets={(subjectDeckQuery.data?.sources ?? []).map(
                   (sourceName) => ({
                     label: sourceName,
