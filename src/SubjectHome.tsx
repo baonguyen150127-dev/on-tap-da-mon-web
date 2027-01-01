@@ -105,7 +105,7 @@ export function ChapterCards({
                 type="button"
                 onClick={() => onStudy(ch.chapter)}
                 aria-label={`Học flashcard chương ${ch.chapter}`}
-                className="flex-1 rounded-[var(--radius)] bg-[var(--accent)] px-3 py-2 font-display text-[15px] font-semibold text-[var(--on-accent)]"
+                className="flex-1 rounded-[var(--radius)] bg-[var(--accent)] px-3 py-3.5 font-display text-base font-semibold text-[var(--on-accent)]"
               >
                 Học chương {ch.chapter}
               </button>
@@ -114,7 +114,7 @@ export function ChapterCards({
                   type="button"
                   onClick={() => onExam(ch.chapter)}
                   aria-label={`Làm trắc nghiệm chương ${ch.chapter}`}
-                  className="flex-1 rounded-[var(--radius)] border border-[var(--accent)] px-3 py-2 font-display text-[15px] font-semibold text-[var(--accent)]"
+                  className="flex-1 rounded-[var(--radius)] border border-[var(--accent)] px-3 py-3.5 font-display text-base font-semibold text-[var(--accent)]"
                 >
                   Thi chương {ch.chapter}
                 </button>
@@ -147,7 +147,7 @@ export function SetCards({
               type="button"
               onClick={() => onOpen(set.label)}
               aria-label={`Mở ${set.label}, ${set.count} câu`}
-              className="flex w-full items-center gap-3 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--surface)] p-4 text-left"
+              className="flex w-full items-center gap-3 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--surface)] p-5 text-left active:scale-[0.99]"
             >
               <span className="min-w-0 flex-1">
                 <span className="block font-display text-base font-bold text-[var(--text)]">

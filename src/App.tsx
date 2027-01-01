@@ -108,7 +108,7 @@ export function App() {
   // tiêu đề môn, thống kê, thẻ chương/bộ đề). TTHCM có dữ liệu sẵn;
   // LSĐ/KTCT trống, nạp câu hỏi là học được.
   const [subjectId, setSubjectId] = useState("tthcm");
-  const [view, setView] = useState<"home" | "app">("app");
+  const [view, setView] = useState<"home" | "app">("home");
   const [genericTab, setGenericTab] = useState<GenericTab>("study");
   const [genericChapter, setGenericChapter] = useState(0);
   const [genericKey, setGenericKey] = useState(0);
