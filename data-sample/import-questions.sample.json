@@ -1,0 +1,14 @@
+[
+  {
+    "chapter": 1,
+    "question": "Câu hỏi mẫu (thay bằng câu hỏi của bạn khi nạp trong app)?",
+    "options": [
+      { "letter": "A", "text": "Lựa chọn A" },
+      { "letter": "B", "text": "Lựa chọn B" },
+      { "letter": "C", "text": "Lựa chọn C" },
+      { "letter": "D", "text": "Lựa chọn D" }
+    ],
+    "correct": "A",
+    "note": ""
+  }
+]

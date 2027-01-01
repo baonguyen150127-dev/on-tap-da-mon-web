@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+
+# Dữ liệu câu hỏi thật: chỉ chạy local, KHÔNG commit / KHÔNG public.
+public/private-data/
+private-data/
+*.private.json
