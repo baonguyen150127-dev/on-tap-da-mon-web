@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { OneScreen } from "./stubs";
 import { api, type ApiResponse } from "./api";
 import { QuestionText } from "./QuestionText";
 import { ExplanationBox } from "./ExplanationBox";
@@ -656,15 +655,32 @@ export function ExamMode({
       else setIndex(index + 1);
     };
 
+    const lightVars = {
+      "--bg": "#eef2f7",
+      "--surface": "#ffffff",
+      "--surface-alt": "#e8edf5",
+      "--text": "#17233b",
+      "--dim": "#5b6b82",
+      "--border": "#dbe3ef",
+      "--accent": "#1d6fe0",
+      "--on-accent": "#ffffff",
+      "--accent-soft": "#e3eefc",
+      "--gold": "#b98a1f",
+      "--gold-soft": "#f7ecd2",
+      "--green": "#2f7d4f",
+      "--green-soft": "#e2efe4",
+      colorScheme: "light",
+    } as React.CSSProperties;
+
     const timerBox = (
-      <div className="flex shrink-0 items-stretch gap-1.5">
+      <div className="flex shrink-0 items-center gap-1.5">
         <p
-          className={`flex items-center border px-2.5 py-1.5 text-sm tabular-nums ${
+          className={`flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-semibold tabular-nums ${
             timeUrgent
-              ? "animate-pulse border-[var(--accent)] font-bold text-[var(--accent)]"
+              ? "animate-pulse border-red-500 bg-red-50 font-bold text-red-600"
               : timeWarning
-                ? "border-[var(--gold)] font-bold text-[var(--gold)]"
-                : "border-[var(--border)] bg-[var(--surface)] text-[var(--text)]"
+                ? "border-amber-500 bg-amber-50 font-bold text-amber-700"
+                : "border-slate-200 bg-slate-50 text-slate-800"
           }`}
           role="timer"
           aria-label={
@@ -673,35 +689,68 @@ export function ExamMode({
               : `Thời gian đã làm ${formatDuration(elapsed)}`
           }
         >
+          <span aria-hidden="true">⏱</span>
           {showTimer
             ? remaining !== null
-              ? `Thời gian còn lại ${formatCountdown(remaining)}`
-              : `Thời gian đã làm ${formatDuration(elapsed)}`
-            : "Thời gian còn lại"}
+              ? formatCountdown(remaining)
+              : formatDuration(elapsed)
+            : "--:--"}
         </p>
         <button
           type="button"
           onClick={() => setShowTimer((v) => !v)}
           aria-pressed={!showTimer}
-          className="border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 font-display text-sm font-bold text-[var(--text)]"
+          className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm font-semibold text-slate-600 hover:bg-slate-50"
         >
           {showTimer ? "Ẩn" : "Mở"}
         </button>
       </div>
     );
 
+    const examHeader = (
+      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 shadow-[0_1px_8px_rgba(15,40,80,0.06)] backdrop-blur">
+        <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center gap-x-3 gap-y-1.5 px-3 py-2.5 sm:flex-nowrap sm:px-5">
+          <button
+            type="button"
+            onClick={() => setPhase("setup")}
+            className="shrink-0 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-sm font-semibold text-slate-700 hover:bg-slate-50"
+          >
+            ← Quay lại
+          </button>
+          <div className="order-3 min-w-0 w-full sm:order-none sm:w-auto sm:flex-1">
+            <p className="truncate font-display text-[15px] font-bold text-slate-900">
+              {scopeLabel}
+            </p>
+            <div className="mt-1 flex items-center gap-2">
+              <div
+                className="h-2 min-w-0 flex-1 overflow-hidden rounded-full bg-slate-200"
+                role="progressbar"
+                aria-valuenow={answeredCount}
+                aria-valuemin={0}
+                aria-valuemax={questions.length}
+                aria-label="Số câu đã trả lời"
+              >
+                <div
+                  className="h-full rounded-full bg-blue-600 transition-[width] duration-300"
+                  style={{
+                    width: `${questions.length ? (answeredCount / questions.length) * 100 : 0}%`,
+                  }}
+                />
+              </div>
+              <span className="shrink-0 text-[13px] font-medium tabular-nums text-slate-500">
+                Đã làm {answeredCount}/{questions.length}
+              </span>
+            </div>
+          </div>
+          {timerBox}
+        </div>
+      </header>
+    );
+
     const navGrid = (
-      <div className="mt-4">
-        <p className="font-display text-sm font-bold text-[var(--text)]">
-          Điều hướng bài thi{" "}
-          <span className="font-medium text-[var(--dim)]">
-            · đã trả lời {answeredCount}/{questions.length} · chưa trả lời{" "}
-            {blankCount}
-            {flaggedCount > 0 ? ` · ⚑ đặt cờ ${flaggedCount}` : ""}
-          </span>
-        </p>
+      <div>
         <div
-          className="mt-2 flex flex-wrap gap-1.5"
+          className="grid grid-cols-8 gap-1.5 sm:grid-cols-10 lg:grid-cols-5"
           role="group"
           aria-label="Điều hướng bài thi, chuyển nhanh tới câu"
         >
@@ -716,31 +765,32 @@ export function ExamMode({
                     ? "đã trả lời đúng"
                     : "đã trả lời sai"
                   : "đã trả lời";
+            const isCurrent = i === index && !showSummary;
             return (
               <button
                 key={i}
                 type="button"
                 aria-label={`Câu ${i + 1}, ${stateLabel}${isFlagged ? ", đã đặt cờ" : ""}`}
-                aria-current={i === index && !showSummary ? "true" : undefined}
+                aria-current={isCurrent ? "true" : undefined}
                 onClick={() => {
                   setShowSummary(false);
                   setIndex(i);
                 }}
-                className={`relative h-9 min-w-9 border px-1 text-[13px] font-medium tabular-nums ${
-                  i === index && !showSummary
-                    ? "border-[var(--accent)] bg-[var(--accent)] text-[var(--on-accent)]"
+                className={`relative h-10 rounded-lg border-2 text-sm font-semibold tabular-nums transition-colors ${
+                  isCurrent
+                    ? "border-blue-700 bg-blue-600 text-white shadow-[0_0_0_2px_#bfdbfe]"
                     : a !== null && instant && a !== qq.correctOrig
-                      ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
+                      ? "border-red-300 bg-red-50 text-red-600 hover:bg-red-100"
                       : a !== null
-                        ? "border-[var(--green)] bg-[var(--green-soft)] text-[var(--green)]"
-                        : "border-[var(--border)] bg-[var(--surface)] text-[var(--dim)]"
-                }`}
+                        ? "border-emerald-300 bg-emerald-50 text-emerald-700 hover:bg-emerald-100"
+                        : "border-slate-200 bg-white text-slate-500 hover:border-blue-300 hover:text-blue-700"
+                } ${isFlagged && !isCurrent ? "ring-2 ring-amber-400 ring-offset-1" : ""}`}
               >
                 {i + 1}
                 {isFlagged && (
                   <span
                     aria-hidden="true"
-                    className="absolute -right-0.5 -top-1.5 text-[10px] leading-none text-[var(--accent)]"
+                    className={`absolute -right-1 -top-2 text-[11px] leading-none ${isCurrent ? "text-amber-300" : "text-amber-500"}`}
                   >
                     ⚑
                   </span>
@@ -749,226 +799,298 @@ export function ExamMode({
             );
           })}
         </div>
+        <ul className="mt-3 space-y-1 text-[13px] text-slate-500">
+          {!showSummary && (
+            <li className="flex items-center gap-2">
+              <span className="h-3.5 w-3.5 rounded border-2 border-blue-700 bg-blue-600" />
+              Đang ở câu này
+            </li>
+          )}
+          <li className="flex items-center gap-2">
+            <span className="h-3.5 w-3.5 rounded border-2 border-emerald-300 bg-emerald-50" />
+            Đã trả lời ({answeredCount})
+          </li>
+          <li className="flex items-center gap-2">
+            <span className="h-3.5 w-3.5 rounded border-2 border-slate-200 bg-white" />
+            Chưa trả lời ({blankCount})
+          </li>
+          <li className="flex items-center gap-2">
+            <span className="flex h-3.5 w-3.5 items-center justify-center rounded border-2 border-slate-200 bg-white text-[10px] text-amber-500 ring-2 ring-amber-400">
+              ⚑
+            </span>
+            Đặt cờ xem lại ({flaggedCount})
+          </li>
+        </ul>
       </div>
+    );
+
+    const navAside = (
+      <aside className="hidden lg:block">
+        <div className="sticky top-[76px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_2px_14px_rgba(15,40,80,0.06)]">
+          <h2 className="font-display text-[15px] font-bold text-slate-900">
+            Điều hướng bài thi
+          </h2>
+          <p className="mb-3 mt-0.5 text-[13px] text-slate-500">
+            Đã làm {answeredCount}/{questions.length} · Còn trống {blankCount}
+            {flaggedCount > 0 ? ` · ⚑ ${flaggedCount}` : ""}
+          </p>
+          {navGrid}
+          <button
+            type="button"
+            onClick={() => setShowSummary(true)}
+            className="mt-4 w-full rounded-xl bg-blue-600 px-4 py-3 font-display font-bold text-white hover:bg-blue-700"
+          >
+            Nộp bài
+          </button>
+          <p className="mt-2 text-center text-[12px] leading-snug text-slate-400">
+            Bài tự lưu, thoát ra vào lại vẫn làm tiếp đúng câu này.
+          </p>
+        </div>
+      </aside>
+    );
+
+    const navMobile = (
+      <details className="rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-[0_2px_14px_rgba(15,40,80,0.06)] lg:hidden">
+        <summary className="cursor-pointer font-display text-[15px] font-bold text-slate-900">
+          Điều hướng bài thi · đã làm {answeredCount}/{questions.length}
+          {flaggedCount > 0 ? ` · ⚑ ${flaggedCount}` : ""}
+        </summary>
+        <div className="mt-3">{navGrid}</div>
+        <button
+          type="button"
+          onClick={() => setShowSummary(true)}
+          className="mt-4 w-full rounded-xl bg-blue-600 px-4 py-3 font-display font-bold text-white"
+        >
+          Nộp bài
+        </button>
+      </details>
     );
 
     if (showSummary) {
       return (
-        <OneScreen maxWidth="42rem" className="bg-[var(--bg)] px-4">
-          <div className="flex flex-wrap items-center justify-between gap-2 pt-3">
-            <button
-              type="button"
-              onClick={() => setPhase("setup")}
-              className="border border-[var(--border)] bg-[var(--surface)] px-4 py-2 font-display text-sm font-bold text-[var(--text)]"
-            >
-              Quay lại
-            </button>
-            {timerBox}
-          </div>
-          <OneScreen.Fill scroll className="py-4">
-            <h2 className="font-display text-xl font-extrabold text-[var(--text)]">
-              Tóm tắt bài làm
-            </h2>
-            <p className="mt-1 text-sm text-[var(--dim)]">{scopeLabel}</p>
-            <p className="mt-3 text-[15px] text-[var(--text)]" role="status">
-              Đã trả lời <strong>{answeredCount}</strong>/{questions.length}{" "}
-              câu · Chưa trả lời <strong>{blankCount}</strong> câu
-              {flaggedCount > 0 ? (
-                <>
-                  {" "}
-                  · ⚑ Đặt cờ <strong>{flaggedCount}</strong> câu
-                </>
-              ) : null}
-              {instant ? (
-                <>
-                  {" "}
-                  · Đúng <strong>{correctCount}</strong> · Sai{" "}
-                  <strong>{wrongAnsweredCount}</strong>
-                </>
-              ) : null}
-            </p>
-            {blankCount > 0 && (
-              <p className="mt-2 border border-[var(--gold)] bg-[var(--gold-soft)] px-3 py-2 text-sm font-medium text-[var(--text)]">
-                Còn {blankCount} câu chưa trả lời. Bấm số câu ở điều hướng để
-                quay lại làm, hoặc nộp luôn ở dưới.
+        <div style={lightVars} className="min-h-dvh bg-[#eef2f7] text-slate-900">
+          {examHeader}
+          <div className="mx-auto grid w-full max-w-6xl gap-4 px-3 py-4 sm:px-5 lg:grid-cols-[minmax(0,1fr)_300px] lg:py-6">
+            <main className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_2px_14px_rgba(15,40,80,0.06)] sm:p-7">
+              <h2 className="font-display text-xl font-extrabold">
+                Tóm tắt bài làm
+              </h2>
+              <p className="mt-1 text-sm text-slate-500">{scopeLabel}</p>
+              <p className="mt-3 text-[15px]" role="status">
+                Đã trả lời <strong>{answeredCount}</strong>/{questions.length}{" "}
+                câu · Chưa trả lời <strong>{blankCount}</strong> câu
+                {flaggedCount > 0 ? (
+                  <>
+                    {" "}
+                    · ⚑ Đặt cờ <strong>{flaggedCount}</strong> câu
+                  </>
+                ) : null}
+                {instant ? (
+                  <>
+                    {" "}
+                    · Đúng <strong>{correctCount}</strong> · Sai{" "}
+                    <strong>{wrongAnsweredCount}</strong>
+                  </>
+                ) : null}
               </p>
-            )}
-            {navGrid}
-            <ul className="mt-4 divide-y divide-[var(--border)] border border-[var(--border)] bg-[var(--surface)]">
-              {questions.map((_qq, i) => {
-                const a = answers[i] ?? null;
-                return (
-                  <li key={i}>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setShowSummary(false);
-                        setIndex(i);
-                      }}
-                      className="flex w-full items-center gap-3 px-3 py-2 text-left text-sm"
-                      aria-label={`Mở câu ${i + 1}, ${a === null ? "chưa trả lời" : "đã trả lời"}${flagged[i] ? ", đã đặt cờ" : ""}`}
-                    >
-                      <span className="w-16 shrink-0 font-display font-bold text-[var(--text)]">
-                        Câu {i + 1}
-                      </span>
-                      <span
-                        className={
+              {blankCount > 0 && (
+                <p className="mt-3 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm font-medium text-amber-900">
+                  Còn {blankCount} câu chưa trả lời. Bấm số câu ở điều hướng
+                  để quay lại làm, hoặc nộp luôn.
+                </p>
+              )}
+              <div className="mt-4 lg:hidden">{navGrid}</div>
+              <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                {questions.map((_qq, i) => {
+                  const a = answers[i] ?? null;
+                  return (
+                    <li key={i}>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setShowSummary(false);
+                          setIndex(i);
+                        }}
+                        className={`flex w-full items-center gap-3 rounded-xl border-2 px-3.5 py-2.5 text-left text-sm ${
                           a === null
-                            ? "font-semibold text-[var(--accent)]"
-                            : "text-[var(--green)]"
-                        }
+                            ? "border-amber-300 bg-amber-50 hover:bg-amber-100"
+                            : "border-slate-200 bg-white hover:border-blue-300"
+                        }`}
+                        aria-label={`Mở câu ${i + 1}, ${a === null ? "chưa trả lời" : "đã trả lời"}${flagged[i] ? ", đã đặt cờ" : ""}`}
                       >
-                        {a === null ? "Chưa trả lời" : "Đã trả lời"}
-                      </span>
-                      {flagged[i] && (
-                        <span className="text-[var(--accent)]">⚑ Đặt cờ</span>
-                      )}
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          </OneScreen.Fill>
-          <div className="flex items-stretch justify-between gap-2 bg-[var(--bg)] pb-3 pt-2">
-            <button
-              type="button"
-              onClick={() => setShowSummary(false)}
-              className="border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 font-display text-sm font-bold text-[var(--text)]"
-            >
-              Trang trước
-            </button>
-            <button
-              type="button"
-              onClick={() => submit()}
-              className="bg-[#0f6cbf] px-6 py-2.5 font-display font-bold text-white"
-            >
-              {blankCount > 0
-                ? `Nộp bài (còn ${blankCount} câu trống)`
-                : "Nộp bài"}
-            </button>
+                        <span className="shrink-0 font-display font-bold">
+                          Câu {i + 1}
+                        </span>
+                        <span
+                          className={
+                            a === null
+                              ? "font-semibold text-amber-700"
+                              : "font-medium text-emerald-700"
+                          }
+                        >
+                          {a === null ? "Chưa trả lời" : "✓ Đã trả lời"}
+                        </span>
+                        {flagged[i] && (
+                          <span className="ml-auto text-amber-500">⚑</span>
+                        )}
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </main>
+            <aside className="hidden lg:block">
+              <div className="sticky top-[76px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_2px_14px_rgba(15,40,80,0.06)]">
+                <h2 className="mb-3 font-display text-[15px] font-bold">
+                  Điều hướng bài thi
+                </h2>
+                {navGrid}
+              </div>
+            </aside>
           </div>
-        </OneScreen>
+          <div className="sticky bottom-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur">
+            <div className="mx-auto flex w-full max-w-6xl items-stretch justify-between gap-3 px-3 py-3 sm:px-5">
+              <button
+                type="button"
+                onClick={() => setShowSummary(false)}
+                className="rounded-xl border border-slate-300 bg-white px-5 py-3 font-display font-bold text-slate-700 hover:bg-slate-50"
+              >
+                ← Quay lại làm bài
+              </button>
+              <button
+                type="button"
+                onClick={() => submit()}
+                className="rounded-xl bg-blue-600 px-6 py-3 font-display font-bold text-white hover:bg-blue-700"
+              >
+                {blankCount > 0
+                  ? `Nộp bài (còn ${blankCount} câu trống)`
+                  : "Nộp bài"}
+              </button>
+            </div>
+          </div>
+        </div>
       );
     }
 
     return (
-      <OneScreen maxWidth="42rem" className="bg-[var(--bg)] px-4">
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-3">
-          <button
-            type="button"
-            onClick={() => setPhase("setup")}
-            className="border border-[var(--border)] bg-[var(--surface)] px-4 py-2 font-display text-sm font-bold text-[var(--text)]"
-          >
-            Quay lại
-          </button>
-          {timerBox}
-        </div>
-        {instant && (
-          <ScoreTally
-            className="mt-2"
-            correct={correctCount}
-            wrong={wrongAnsweredCount}
-            rest={blankCount}
-            restLabel="○ Chưa làm"
-          />
-        )}
-        {timeUrgent && remaining !== null && (
-          <p
-            role="status"
-            className="mt-2 border border-[var(--accent)] bg-[var(--accent-soft)] px-3 py-1.5 text-center font-display text-sm font-bold text-[var(--accent)]"
-          >
-            Còn {remaining} giây — hết giờ bài tự nộp!
-          </p>
-        )}
-        {saveError && (
-          <p className="mt-1.5 text-center text-[13px] text-[var(--accent)]">
-            Chưa lưu được bài dở — kiểm tra kết nối.
-          </p>
-        )}
-
-        <OneScreen.Fill scroll className="py-4">
-          <div className="flex items-start gap-2 sm:gap-3">
-            {/* Hộp thông tin câu hỏi kiểu Moodle UTEx */}
-            <div className="w-[104px] shrink-0 border border-[var(--border)] bg-[var(--surface)] px-2.5 py-2 sm:w-[120px] sm:px-3">
-              <p className="font-display text-[15px] font-semibold leading-tight text-[var(--text)]">
-                Câu hỏi
-              </p>
-              <p className="font-display text-3xl font-extrabold leading-none text-[var(--text)]">
-                {index + 1}
-              </p>
-              <p className="mt-2 text-[12px] leading-snug text-[var(--dim)]">
-                {pickedHere !== null ? "Đã trả lời" : "Chưa trả lời"}
-              </p>
-              <p className="mt-1 text-[12px] leading-snug text-[var(--dim)]">
-                Đạt điểm 1,00
-              </p>
-              <button
-                type="button"
-                aria-pressed={flaggedHere}
-                aria-label={
-                  flaggedHere
-                    ? `Bỏ cờ câu ${index + 1}`
-                    : `Đặt cờ câu ${index + 1}`
-                }
-                onClick={toggleFlag}
-                className={`mt-1 px-0.5 py-1 text-left text-[13px] font-medium ${
-                  flaggedHere
-                    ? "font-bold text-[var(--accent)]"
-                    : "text-[#0f6cbf]"
-                }`}
+      <div style={lightVars} className="min-h-dvh bg-[#eef2f7] text-slate-900">
+        {examHeader}
+        <div className="mx-auto grid w-full max-w-6xl gap-4 px-3 py-4 sm:px-5 lg:grid-cols-[minmax(0,1fr)_300px] lg:py-6">
+          <div className="min-w-0 space-y-4">
+            {navMobile}
+            {instant && (
+              <ScoreTally
+                correct={correctCount}
+                wrong={wrongAnsweredCount}
+                rest={blankCount}
+                restLabel="○ Chưa làm"
+              />
+            )}
+            {timeUrgent && remaining !== null && (
+              <p
+                role="status"
+                className="rounded-xl border border-red-300 bg-red-50 px-4 py-2.5 text-center font-display text-sm font-bold text-red-600"
               >
-                ⚑ {flaggedHere ? "Đã đặt cờ" : "Đặt cờ"}
-              </button>
-            </div>
-
-            <div className="min-w-0 flex-1 border border-[var(--border)] bg-[#e9f0f3] px-4 py-4 dark:bg-[#22303a]">
-              <p className="text-[12px] text-[var(--dim)]">
-                Chương {q.card.chapter} · {q.card.source}
-                {q.card.facultyNumber !== undefined
-                  ? ` · Câu gốc ${q.card.facultyNumber}/87`
-                  : ""}
-                {q.card.exam40Number !== undefined
-                  ? ` · Câu gốc ${q.card.exam40Number}/40`
-                  : ""}
-                {q.card.deche40Number !== undefined
-                  ? ` · Câu ${q.card.deche40Number}/40`
-                  : ""}
+                Còn {remaining} giây — hết giờ bài tự nộp!
               </p>
+            )}
+            {saveError && (
+              <p className="text-center text-[13px] font-medium text-red-600">
+                Chưa lưu được bài dở — kiểm tra kết nối.
+              </p>
+            )}
+
+            <main
+              key={index}
+              className="card-face-anim rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_2px_14px_rgba(15,40,80,0.06)] sm:p-7"
+            >
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="rounded-full bg-blue-600 px-3 py-1 font-display text-sm font-bold text-white">
+                  Câu {index + 1}/{questions.length}
+                </span>
+                <span className="rounded-full bg-slate-100 px-3 py-1 text-[13px] font-medium text-slate-600">
+                  Chương {q.card.chapter} · {q.card.source}
+                  {q.card.facultyNumber !== undefined
+                    ? ` · Câu gốc ${q.card.facultyNumber}/87`
+                    : ""}
+                  {q.card.exam40Number !== undefined
+                    ? ` · Câu gốc ${q.card.exam40Number}/40`
+                    : ""}
+                  {q.card.deche40Number !== undefined
+                    ? ` · Câu ${q.card.deche40Number}/40`
+                    : ""}
+                </span>
+                <span
+                  className={`rounded-full px-3 py-1 text-[13px] font-semibold ${
+                    pickedHere !== null
+                      ? "bg-emerald-50 text-emerald-700"
+                      : "bg-amber-50 text-amber-700"
+                  }`}
+                >
+                  {pickedHere !== null ? "✓ Đã trả lời" : "Chưa trả lời"}
+                </span>
+                <button
+                  type="button"
+                  aria-pressed={flaggedHere}
+                  aria-label={
+                    flaggedHere
+                      ? `Bỏ cờ câu ${index + 1}`
+                      : `Đặt cờ câu ${index + 1}`
+                  }
+                  onClick={toggleFlag}
+                  className={`ml-auto rounded-full border-2 px-3.5 py-1 text-sm font-semibold ${
+                    flaggedHere
+                      ? "border-amber-400 bg-amber-50 text-amber-700"
+                      : "border-slate-200 bg-white text-slate-500 hover:border-amber-300 hover:text-amber-600"
+                  }`}
+                >
+                  ⚑ {flaggedHere ? "Đã đặt cờ" : "Đặt cờ"}
+                </button>
+              </div>
+
               {q.card.confidence === "uncertain" && (
-                <p className="mt-2 border border-[var(--gold)] bg-[var(--gold-soft)] px-3 py-2 text-sm font-medium text-[var(--text)]">
-                  <span className="font-display font-bold text-[var(--gold)]">
+                <p className="mt-4 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm font-medium text-amber-900">
+                  <span className="font-display font-bold">
                     * Đáp án chưa chắc
                   </span>{" "}
                   — đáp án suy từ giáo trình, không phải đáp án chính thức của
                   khoa. Chấm theo đáp án suy này.
                 </p>
               )}
-              <div className="mt-1.5">
+
+              <div className="mt-4">
                 <QuestionText
                   text={q.card.question}
-                  className="text-[15px] leading-relaxed text-[var(--text)]"
+                  className="text-[17px] font-medium leading-relaxed text-slate-900"
                 />
               </div>
-              <p className="mt-4 text-[15px] text-[var(--text)]">
-                Select one:
-              </p>
+
               <div
-                className="mt-2 space-y-1"
+                className="mt-5 space-y-2.5"
                 role="radiogroup"
                 aria-label={`Đáp án câu ${index + 1}`}
               >
                 {q.options.map((opt) => {
                   const isPicked = pickedHere === opt.origLetter;
                   const isCorrectOpt = opt.origLetter === q.correctOrig;
-                  const colorCls = showColors
+                  const cardCls = showColors
                     ? isCorrectOpt
-                      ? "border-[var(--green)] bg-[var(--green-soft)]"
+                      ? "border-emerald-500 bg-emerald-50"
                       : isPicked
-                        ? "border-[var(--accent)] bg-[var(--accent-soft)]"
-                        : "border-transparent"
+                        ? "border-red-500 bg-red-50"
+                        : "border-slate-200 bg-white"
                     : isPicked
-                      ? "border-[#0f6cbf] bg-white/70 dark:bg-white/10"
-                      : "border-transparent";
+                      ? "border-blue-600 bg-blue-50 shadow-[0_0_0_2px_#bfdbfe]"
+                      : "border-slate-200 bg-white hover:border-blue-400 hover:bg-blue-50/50";
+                  const badgeCls = showColors
+                    ? isCorrectOpt
+                      ? "bg-emerald-500 text-white"
+                      : isPicked
+                        ? "bg-red-500 text-white"
+                        : "bg-slate-100 text-slate-600"
+                    : isPicked
+                      ? "bg-blue-600 text-white"
+                      : "bg-slate-100 text-slate-600";
                   return (
                     <button
                       key={opt.origLetter}
@@ -977,38 +1099,40 @@ export function ExamMode({
                       aria-checked={isPicked}
                       aria-label={`${opt.letter}. ${opt.text}`}
                       onClick={() => pickAnswer(opt.origLetter)}
-                      className={`flex w-full items-start gap-2.5 border px-2.5 py-2 text-left text-[15px] leading-relaxed text-[var(--text)] ${colorCls}`}
+                      className={`flex w-full items-start gap-3 rounded-xl border-2 px-4 py-3.5 text-left text-[16px] leading-relaxed text-slate-900 transition-colors ${cardCls}`}
                     >
                       <span
                         aria-hidden="true"
-                        className={`mt-0.5 flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border-2 ${
-                          isPicked
-                            ? "border-[#0f6cbf]"
-                            : "border-[var(--dim)]"
-                        }`}
+                        className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full font-display text-[15px] font-bold ${badgeCls}`}
                       >
-                        {isPicked && (
-                          <span className="h-2.5 w-2.5 rounded-full bg-[#0f6cbf]" />
-                        )}
+                        {opt.letter}
                       </span>
-                      <span className="min-w-0 whitespace-pre-wrap">
-                        <span className="font-semibold">{opt.letter}.</span>{" "}
+                      <span className="min-w-0 flex-1 whitespace-pre-wrap pt-0.5">
                         {opt.text}
                         {showColors && isCorrectOpt && (
-                          <span className="ml-2 font-display text-[13px] font-bold text-[var(--green)]">
+                          <span className="ml-2 font-display text-sm font-bold text-emerald-600">
                             ✓ Đúng
                           </span>
                         )}
                         {showColors && isPicked && !isCorrectOpt && (
-                          <span className="ml-2 font-display text-[13px] font-bold text-[var(--accent)]">
+                          <span className="ml-2 font-display text-sm font-bold text-red-600">
                             ✗ Sai
                           </span>
                         )}
                       </span>
+                      {isPicked && !showColors && (
+                        <span
+                          aria-hidden="true"
+                          className="pt-1 font-display font-bold text-blue-600"
+                        >
+                          ✓
+                        </span>
+                      )}
                     </button>
                   );
                 })}
               </div>
+
               {showColors && (
                 <FeedbackBanner
                   correct={pickedCorrect}
@@ -1025,48 +1149,52 @@ export function ExamMode({
                 />
               )}
               {showColors && q.card.note.trim() !== "" && (
-                <div className="mt-4 border border-[var(--gold)] bg-[var(--gold-soft)] px-4 py-3">
-                  <p className="text-sm font-semibold text-[var(--gold)]">
+                <div className="mt-4 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3">
+                  <p className="text-sm font-semibold text-amber-800">
                     {q.card.confidence === "uncertain"
                       ? "Vì sao đáp án này chưa chắc"
                       : "Lưu ý đáp án"}
                   </p>
-                  <p className="mt-1 whitespace-pre-wrap text-[15px] leading-relaxed text-[var(--text)]">
+                  <p className="mt-1 whitespace-pre-wrap text-[15px] leading-relaxed text-slate-900">
                     {q.card.note}
                   </p>
                 </div>
               )}
-            </div>
+              <p className="mt-5 hidden text-[13px] text-slate-400 lg:block">
+                Phím tắt: A–D hoặc 1–4 chọn đáp án, ←/→ chuyển câu. Bài tự
+                lưu, đồng hồ tạm dừng khi thoát.
+              </p>
+            </main>
           </div>
 
-          {navGrid}
-          <p className="mt-3 text-[13px] text-[var(--dim)]">
-            Chọn đáp án rồi bấm Trang tiếp. Bài tự lưu: Quay lại hay thoát ra
-            vào lại vẫn làm tiếp đúng câu này, đồng hồ tạm dừng lúc thoát.
-          </p>
-        </OneScreen.Fill>
+          {navAside}
+        </div>
 
-        <div className="flex items-stretch justify-between gap-2 bg-[var(--bg)] pb-3 pt-2">
-          {index > 0 ? (
+        <div className="sticky bottom-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur">
+          <div className="mx-auto flex w-full max-w-6xl items-stretch gap-3 px-3 py-3 sm:px-5">
             <button
               type="button"
+              disabled={index === 0}
               onClick={() => setIndex(index - 1)}
-              className="border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 font-display text-sm font-bold text-[var(--text)]"
+              className="flex-1 rounded-xl border border-slate-300 bg-white px-5 py-3 font-display font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-40 sm:flex-none sm:px-8"
             >
-              Trang trước
+              ← Câu trước
             </button>
-          ) : (
-            <span aria-hidden="true" />
-          )}
-          <button
-            type="button"
-            onClick={goNext}
-            className="bg-[#0f6cbf] px-6 py-2.5 font-display font-bold text-white"
-          >
-            Trang tiếp
-          </button>
+            <span className="hidden items-center text-sm font-medium tabular-nums text-slate-500 sm:flex">
+              Câu {index + 1}/{questions.length}
+            </span>
+            <button
+              type="button"
+              onClick={goNext}
+              className="flex-1 rounded-xl bg-blue-600 px-5 py-3 font-display font-bold text-white hover:bg-blue-700 sm:ml-auto sm:flex-none sm:px-8"
+            >
+              {index >= questions.length - 1
+                ? "Tóm tắt & nộp bài →"
+                : "Câu tiếp →"}
+            </button>
+          </div>
         </div>
-      </OneScreen>
+      </div>
     );
   }
 
